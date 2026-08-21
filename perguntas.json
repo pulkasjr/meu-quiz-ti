@@ -1,0 +1,52 @@
+[
+  {
+    "pergunta": "Qual componente é considerado o 'cérebro' do computador, responsável por processar dados?",
+    "opcoes": ["Memória RAM", "Disco Rígido (HD)", "Processador (CPU)", "Placa de Vídeo"],
+    "correta": 2
+  },
+  {
+    "pergunta": "No Linux (como o seu Manjaro), qual é o nome do usuário que tem poderes totais sobre o sistema?",
+    "opcoes": ["Admin", "Superuser", "Root", "Manager"],
+    "correta": 2
+  },
+  {
+    "pergunta": "O que acontece com os dados armazenados na Memória RAM quando o computador é desligado?",
+    "opcoes": ["Eles são salvos permanentemente", "Eles são apagados (Memória Volátil)", "Eles são movidos para o processador", "Eles ficam salvos na nuvem"],
+    "correta": 1
+  },
+  {
+    "pergunta": "Qual desses protocolos é usado para navegar na internet de forma segura (criptografada)?",
+    "opcoes": ["HTTP", "HTTPS", "FTP", "SMTP"],
+    "correta": 1
+  },
+  {
+    "pergunta": "Qual comando Linux você usaria para criar uma pasta nova via terminal?",
+    "opcoes": ["mkdir", "touch", "ls", "rmdir"],
+    "correta": 0
+  },
+  {
+    "pergunta": "Na lógica de programação, o que é uma 'variável'?",
+    "opcoes": ["Um erro no código", "Um valor que nunca muda", "Um espaço na memória para guardar um dado que pode variar", "O nome do arquivo principal"],
+    "correta": 2
+  },
+  {
+    "pergunta": "O que significa a sigla SSD, a tecnologia que substituiu os HDs antigos?",
+    "opcoes": ["Super System Disk", "Solid State Drive", "System Storage Device", "Secure Static Drive"],
+    "correta": 1
+  },
+  {
+    "pergunta": "Qual é a função básica de um Roteador em uma rede?",
+    "opcoes": ["Aumentar a velocidade do processador", "Interligar diferentes redes e encaminhar pacotes de dados", "Armazenar sites da internet", "Proteger o computador de vírus"],
+    "correta": 1
+  },
+  {
+    "pergunta": "O que é um algoritmo?",
+    "opcoes": ["Uma linguagem de programação", "Uma marca de computador", "Uma sequência lógica de passos para resolver um problema", "Um componente do monitor"],
+    "correta": 2
+  },
+  {
+    "pergunta": "Qual desses sistemas operacionais é baseado em Código Aberto (Open Source)?",
+    "opcoes": ["Windows", "macOS", "Linux", "iOS"],
+    "correta": 2
+  }
+]
