@@ -1,0 +1,397 @@
+{
+  "titulo": "TI - Tecnologia da Informação - Nível Avançado",
+  "nivel": "avançado",
+  "total_questoes": 70,
+  "categorias": {
+    "hardware": {
+      "descricao": "Arquitetura avançada, engenharia de sistemas e infraestrutura física",
+      "questoes": [
+        {
+          "id": 1,
+          "pergunta": "O que é arquitetura NUMA (Non-Uniform Memory Access) e onde é aplicada?",
+          "resposta": "NUMA é uma arquitetura de memória onde cada processador tem acesso direto a uma parte da memória RAM, mas pode acessar a memória de outros processadores com maior latência. É usada em servidores de alta performance e supercomputadores para escalar além de centenas de núcleos."
+        },
+        {
+          "id": 2,
+          "pergunta": "O que é um FPGA (Field-Programmable Gate Array) e qual sua vantagem sobre CPU/GPU?",
+          "resposta": "FPGA é um circuito integrado reconfigurável que pode ser programado para executar funções específicas em hardware. Vantagem: paralelismo massivo e eficiência energética superior a CPUs/GPUs para tarefas especializadas como processamento de sinais, criptografia e aceleração de IA."
+        },
+        {
+          "id": 3,
+          "pergunta": "O que é computação quântica e qual a diferença fundamental para computação clássica?",
+          "resposta": "Computação quântica usa qubits que podem existir em superposição (0 e 1 simultaneamente) e emaranhamento, permitindo processar múltiplos estados ao mesmo tempo. Isso permite resolver problemas exponencialmente mais rápido que computadores clássicos em áreas como criptografia, otimização e simulação molecular."
+        },
+        {
+          "id": 4,
+          "pergunta": "O que é uma SAN (Storage Area Network) e como difere de NAS?",
+          "resposta": "SAN é uma rede dedicada de alta velocidade (geralmente Fibre Channel ou iSCSI) que conecta servidores a storage arrays, apresentando discos como dispositivos locais (bloco). NAS usa protocolo de arquivo (NFS/SMB) e apresenta storage como compartilhamentos de rede. SAN é mais rápido e escalável para datacenters."
+        },
+        {
+          "id": 5,
+          "pergunta": "O que é DPDK (Data Plane Development Kit) e para que serve?",
+          "resposta": "DPDK é um conjunto de bibliotecas que permite processar pacotes de rede em userspace, contornando a pilha de rede do kernel do SO. Aumenta drasticamente a taxa de processamento de pacotes, sendo usado em firewalls de alta performance, roteadores virtuais e telecomunicações (5G)."
+        },
+        {
+          "id": 6,
+          "pergunta": "O que é uma arquitetura ARM e por que está ganhando espaço em datacenters?",
+          "resposta": "ARM é uma arquitetura RISC (Reduced Instruction Set Computer) com maior eficiência energética que x86. Está ganhando espaço em datacenters (AWS Graviton, Ampere Altra) devido ao menor consumo de energia, menor custo operacional e desempenho competitivo para cargas de trabalho em nuvem."
+        },
+        {
+          "id": 7,
+          "pergunta": "O que é RDMA (Remote Direct Memory Access)?",
+          "resposta": "RDMA permite que um computador acesse diretamente a memória de outro computador em rede sem envolver o sistema operacional ou CPU. Reduz latência e overhead de rede, sendo essencial para clusters de alta performance (HPC), bancos de dados distribuídos e storage NVMe-oF."
+        },
+        {
+          "id": 8,
+          "pergunta": "O que é um chassis blade server e qual sua vantagem?",
+          "resposta": "Blade server é um servidor compacto em formato de placa que se encaixa em um chassis compartilhado com fonte de alimentação, refrigeração e conectividade. Vantagem: alta densidade de computação, menor consumo de energia, fácil gerenciamento centralizado e menor ocupação de rack."
+        }
+      ]
+    },
+    "software": {
+      "descricao": "Sistemas operacionais avançados, kernel e engenharia de software",
+      "questoes": [
+        {
+          "id": 9,
+          "pergunta": "O que é eBPF (extended Berkeley Packet Filter) e por que revolucionou o Linux?",
+          "resposta": "eBPF permite executar programas seguros no kernel do Linux sem modificar o código-fonte do kernel. É usado para observabilidade (monitoramento de performance), segurança (detecção de ameaças em runtime), networking (load balancing no kernel) e tracing de sistemas."
+        },
+        {
+          "id": 10,
+          "pergunta": "O que é um sistema de arquivos distribuído (DFS) e quais os mais usados?",
+          "resposta": "DFS permite que múltiplos servidores compartilhem storage como um único sistema de arquivos. Os mais usados: HDFS (Hadoop), Ceph (block/object/file), GlusterFS, Lustre (HPC), Google File System (GFS), Amazon EFS."
+        },
+        {
+          "id": 11,
+          "pergunta": "O que é um microkernel e como difere de um kernel monolítico?",
+          "resposta": "Microkernel mantém apenas funções essenciais no kernel (gerenciamento de memória, IPC, scheduling), movendo drivers e serviços para userspace. Kernel monolítico inclui tudo no kernel. Microkernel é mais seguro e modular, mas com overhead de IPC. Exemplo: seL4, QNX, MINIX."
+        },
+        {
+          "id": 12,
+          "pergunta": "O que é um sistema operacional de tempo real (RTOS)?",
+          "resposta": "RTOS garante tempo de resposta determinístico e previsível para eventos críticos. É usado em sistemas embarcados, automotivo, aeroespacial, equipamentos médicos e IoT industrial. Exemplos: FreeRTOS, VxWorks, QNX, Zephyr."
+        },
+        {
+          "id": 13,
+          "pergunta": "O que é um namespace em Linux e como é usado em containers?",
+          "resposta": "Namespaces isolam recursos do sistema entre processos, permitindo que cada container tenha sua própria visão de rede, PID, mounts, usuários, IPC e UTS. É a base do isolamento de containers no Docker e Kubernetes."
+        },
+        {
+          "id": 14,
+          "pergunta": "O que é cgroups (control groups) no Linux?",
+          "resposta": "cgroups limitam, contabilizam e isolam o uso de recursos (CPU, memória, disco, rede) de grupos de processos. É a tecnologia que permite definir quotas de recursos para containers e evitar que um processo monopolize o sistema."
+        },
+        {
+          "id": 15,
+          "pergunta": "O que é um sistema de arquivos copy-on-write (CoW) como Btrfs e ZFS?",
+          "resposta": "CoW cria cópias de dados apenas quando são modificados, em vez de copiar tudo antecipadamente. Permite snapshots instantâneos, deduplicação de dados e recuperação rápida. ZFS e Btrfs são exemplos com recursos avançados de integridade e compressão."
+        },
+        {
+          "id": 16,
+          "pergunta": "O que é um JIT compiler (Just-In-Time) e qual sua relação com JVM?",
+          "resposta": "JIT compila bytecode para código de máquina nativo durante a execução do programa, otimizando trechos de código frequentemente usados. A JVM (Java Virtual Machine) usa JIT (HotSpot) para melhorar o desempenho de aplicações Java em runtime."
+        }
+      ]
+    },
+    "redes": {
+      "descricao": "Protocolos avançados, engenharia de tráfego e redes definidas por software",
+      "questoes": [
+        {
+          "id": 17,
+          "pergunta": "O que é SDN (Software-Defined Networking) e quais seus componentes?",
+          "resposta": "SDN separa o plano de controle do plano de dados da rede. Componentes: Controlador SDN (cérebro da rede), Switches OpenFlow (plano de dados) e API Northbound/Southbound. Permite gerenciamento centralizado, automação e programabilidade da rede."
+        },
+        {
+          "id": 18,
+          "pergunta": "O que é BGP (Border Gateway Protocol) e por que é fundamental para a internet?",
+          "resposta": "BGP é o protocolo de roteamento entre sistemas autônomos (AS) na internet. É um protocolo path-vector que decide o melhor caminho baseado em políticas e atributos. Sem BGP, não haveria comunicação entre redes de diferentes provedores."
+        },
+        {
+          "id": 19,
+          "pergunta": "O que é MPLS (Multiprotocol Label Switching)?",
+          "resposta": "MPLS é uma tecnologia de roteamento baseada em rótulos (labels) em vez de endereços IP, criando caminhos virtuais (LSPs) entre nós. Oferece QoS garantido, menor latência e é usado em VPNs corporativas e backbone de provedores."
+        },
+        {
+          "id": 20,
+          "pergunta": "O que é VXLAN (Virtual Extensible LAN)?",
+          "resposta": "VXLAN é um protocolo de encapsulamento que estende redes VLAN sobre redes IP (underlay), permitindo até 16 milhões de segmentos de rede (vs 4096 VLANs). É essencial para redes de datacenter modernas e overlay networks em nuvem."
+        },
+        {
+          "id": 21,
+          "pergunta": "O que é um spine-leaf topology em datacenters?",
+          "resposta": "Spine-leaf é uma topologia de rede de duas camadas onde cada switch leaf (acesso) se conecta a todos os switches spine (core). Garante caminho previsível de 1 ou 2 saltos, elimina STP, suporta ECMP e é ideal para East-West traffic em datacenters modernos."
+        },
+        {
+          "id": 22,
+          "pergunta": "O que é QUIC e por que está substituindo TCP+TLS em HTTP/3?",
+          "resposta": "QUIC é um protocolo de transporte baseado em UDP que combina handshake de conexão e criptografia TLS em uma única rodada, reduzindo latência. Elimina head-of-line blocking do TCP, suporta migração de conexão entre redes e é o transporte do HTTP/3."
+        },
+        {
+          "id": 23,
+          "pergunta": "O que é um anycast IP e como a Cloudflare o utiliza?",
+          "resposta": "Anycast anuncia o mesmo endereço IP em múltiplos locais geográficos. O roteador direciona o tráfego para o servidor mais próximo. Cloudflare usa anycast para distribuir conteúdo globalmente com baixa latência e tolerância a falhas automática."
+        },
+        {
+          "id": 24,
+          "pergunta": "O que é segment routing (SRv6)?",
+          "resposta": "Segment Routing é uma arquitetura de roteamento de origem onde o pacote carrega a lista de segmentos (caminho) a seguir. SRv6 usa endereços IPv6 como segmentos, simplificando a rede, eliminando MPLS e permitindo programabilidade do caminho de pacotes."
+        },
+        {
+          "id": 25,
+          "pergunta": "O que é um DPU (Data Processing Unit)?",
+          "resposta": "DPU é um processador especializado que descarrega tarefas de rede, storage e segurança da CPU, executando-as em hardware dedicado. É usado em datacenters modernos para acelerar virtualização, criptografia e processamento de pacotes. Exemplos: NVIDIA BlueField, Intel IPU."
+        },
+        {
+          "id": 26,
+          "pergunta": "O que é SR-IOV (Single Root I/O Virtualization)?",
+          "resposta": "SR-IOV permite que uma placa de rede física seja dividida em múltiplas funções virtuais (VFs), cada uma passada diretamente para uma VM sem passar pelo hipervisor. Reduz latência e overhead de CPU em workloads de alta performance."
+        }
+      ]
+    },
+    "seguranca_informacao": {
+      "descricao": "Cibersegurança avançada, threat intelligence e resposta a incidentes",
+      "questoes": [
+        {
+          "id": 27,
+          "pergunta": "O que é um APT (Advanced Persistent Threat)?",
+          "resposta": "APT é um ataque sofisticado e prolongado onde um invasor mantém acesso não autorizado a uma rede por meses ou anos, exfiltrando dados sensíveis sem ser detectado. Geralmente é patrocinado por estados-nação ou grupos criminosos organizados."
+        },
+        {
+          "id": 28,
+          "pergunta": "O que é EDR (Endpoint Detection and Response)?",
+          "resposta": "EDR é uma solução de segurança que monitora endpoints em tempo real, coleta telemetria de comportamento, detecta ameaças avançadas usando ML e permite investigação e resposta automatizada a incidentes. Exemplos: CrowdStrike, SentinelOne, Microsoft Defender for Endpoint."
+        },
+        {
+          "id": 29,
+          "pergunta": "O que é um SOC (Security Operations Center)?",
+          "resposta": "SOC é uma equipe centralizada e um ambiente tecnológico responsável por monitorar, detectar, analisar e responder a incidentes de segurança cibernética 24/7, usando SIEM, EDR, threat intelligence e playbooks de resposta."
+        },
+        {
+          "id": 30,
+          "pergunta": "O que é threat intelligence e quais os tipos de IOC?",
+          "resposta": "Threat intelligence é informação contextualizada sobre ameaças cibernéticas para tomada de decisão. IOCs (Indicadores de Compromisso) incluem: hashes de arquivos, IPs maliciosos, domínios, URLs, assinaturas YARA, padrões de comportamento (TTPs do MITRE ATT&CK)."
+        },
+        {
+          "id": 31,
+          "pergunta": "O que é homomorphic encryption e qual seu potencial?",
+          "resposta": "Criptografia homomórfica permite realizar cálculos em dados criptografados sem precisar descriptografá-los. Potencial: processamento de dados sensíveis em nuvem sem expor o conteúdo (computação confidencial), revolucionando privacidade e compliance."
+        },
+        {
+          "id": 32,
+          "pergunta": "O que é um red team vs blue team vs purple team?",
+          "resposta": "Red team simula ataques reais para testar defesas. Blue team defende a infraestrutura e responde a incidentes. Purple team combina ambos, com colaboração contínua entre atacantes e defensores para melhorar a postura de segurança."
+        },
+        {
+          "id": 33,
+          "pergunta": "O que é XDR (Extended Detection and Response)?",
+          "resposta": "XDR é uma evolução do EDR que integra dados de múltiplas fontes (endpoints, rede, email, cloud, identidade) em uma única plataforma, usando correlação automática para detectar ameaças sofisticadas que atravessam múltiplos vetores."
+        },
+        {
+          "id": 34,
+          "pergunta": "O que é supply chain attack e qual o caso mais famoso?",
+          "resposta": "Supply chain attack compromete um fornecedor de software ou hardware para atingir múltiplas vítimas indiretamente. O caso mais famoso é o SolarWinds Orion (2020), onde malware foi inserido em uma atualização legítima, afetando milhares de organizações globais."
+        },
+        {
+          "id": 35,
+          "pergunta": "O que é criptografia pós-quântica (PQC)?",
+          "resposta": "PQC são algoritmos de criptografia resistentes a ataques de computadores quânticos, que podem quebrar RSA e ECC. O NIST já padronizou algoritmos como CRYSTALS-Kyber (encriptação) e CRYSTALS-Dilithium (assinaturas) para transição segura."
+        },
+        {
+          "id": 36,
+          "pergunta": "O que é um bug bounty program?",
+          "resposta": "Bug bounty é um programa onde empresas pagam recompensas a pesquisadores de segurança que encontram e reportam vulnerabilidades de forma responsável. Plataformas: HackerOne, Bugcrowd, Intigriti. Empresas como Google, Facebook e Microsoft mantêm programas ativos."
+        }
+      ]
+    },
+    "banco_de_dados": {
+      "descricao": "Arquitetura de dados, alta disponibilidade e processamento distribuído",
+      "questoes": [
+        {
+          "id": 37,
+          "pergunta": "O que é eventual consistency e qual o teorema CAP?",
+          "resposta": "Eventual consistency garante que, se não houver novas atualizações, todas as réplicas convergirão para o mesmo valor. O teorema CAP afirma que um sistema distribuído não pode garantir simultaneamente Consistência, Disponibilidade e Tolerância a Partições — deve escolher dois."
+        },
+        {
+          "id": 38,
+          "pergunta": "O que é um banco de dados NewSQL e qual problema resolve?",
+          "resposta": "NewSQL combina a escalabilidade horizontal dos bancos NoSQL com as garantias ACID dos bancos relacionais. Resolve o problema de bancos SQL tradicionais não escalarem bem horizontalmente. Exemplos: Google Spanner, CockroachDB, YugabyteDB, TiDB."
+        },
+        {
+          "id": 39,
+          "pergunta": "O que é um data warehouse e como difere de um data lake?",
+          "resposta": "Data warehouse armazena dados estruturados e processados para análise e BI, com schema-on-write. Data lake armazena dados brutos em qualquer formato (estruturado, semi e não-estruturado) com schema-on-read, ideal para ML e big data."
+        },
+        {
+          "id": 40,
+          "pergunta": "O que é replicação síncrona vs assíncrona em bancos de dados?",
+          "resposta": "Replicação síncrona confirma a transação apenas após todas as réplicas confirmarem, garantindo consistência forte mas com maior latência. Assíncrona confirma imediatamente e replica em background, oferecendo menor latência mas risco de perda de dados em falhas."
+        },
+        {
+          "id": 41,
+          "pergunta": "O que é um índice invertido e onde é usado?",
+          "resposta": "Índice invertido mapeia termos para os documentos que os contêm, em vez de mapear documentos para termos. É a estrutura fundamental de motores de busca (Elasticsearch, Solr, Lucene) e bancos de dados de texto completo."
+        },
+        {
+          "id": 42,
+          "pergunta": "O que é um banco de dados em memória (in-memory database)?",
+          "resposta": "Banco em memória armazena dados principalmente na RAM, oferecendo latência microssegundos. Usado para cache, sessões, filas de mensagens e aplicações de alta velocidade. Exemplos: Redis, Memcached, SAP HANA, VoltDB."
+        },
+        {
+          "id": 43,
+          "pergunta": "O que é CDC (Change Data Capture)?",
+          "resposta": "CDC captura alterações em um banco de dados em tempo real (INSERT, UPDATE, DELETE) e as replica para outros sistemas (data warehouse, cache, stream processing). Implementações: Debezium, AWS DMS, Oracle GoldenGate."
+        },
+        {
+          "id": 44,
+          "pergunta": "O que é um banco de dados orientado a grafos e quando usá-lo?",
+          "resposta": "Banco de grafos armazena dados como nós, arestas e propriedades, otimizado para consultas de relacionamentos complexos. Ideal para: redes sociais, detecção de fraude, recomendações, análise de supply chain. Exemplos: Neo4j, Amazon Neptune, ArangoDB."
+        }
+      ]
+    },
+    "programacao": {
+      "descricao": "Engenharia de software avançada, arquitetura e sistemas distribuídos",
+      "questoes": [
+        {
+          "id": 45,
+          "pergunta": "O que é arquitetura de microsserviços e quais seus trade-offs?",
+          "resposta": "Microsserviços dividem uma aplicação em serviços independentes, cada um com seu próprio banco de dados e deploy. Vantagens: escalabilidade independente, tecnologias diversas, resiliência. Trade-offs: complexidade de comunicação, consistência eventual, observabilidade, overhead operacional."
+        },
+        {
+          "id": 46,
+          "pergunta": "O que é um message broker e quais os mais usados?",
+          "resposta": "Message broker é um middleware que recebe, roteia e entrega mensagens entre aplicações de forma assíncrona e desacoplada. Mais usados: Apache Kafka (streaming), RabbitMQ (AMQP), Apache Pulsar, AWS SQS/SNS, Redis Streams."
+        },
+        {
+          "id": 47,
+          "pergunta": "O que é um circuit breaker em sistemas distribuídos?",
+          "resposta": "Circuit breaker é um padrão que interrompe chamadas a um serviço falho temporariamente, evitando cascata de falhas. Estados: Closed (normal), Open (bloqueia chamadas), Half-Open (testa recuperação). Implementações: Hystrix, Resilience4j, Polly."
+        },
+        {
+          "id": 48,
+          "pergunta": "O que é idempotência e por que é crucial em APIs distribuídas?",
+          "resposta": "Idempotência garante que múltiplas execuções de uma operação produzam o mesmo resultado que uma única execução. É crucial porque em sistemas distribuídos timeouts e retries podem causar duplicação de requisições. Exemplo: DELETE e PUT HTTP idempotentes."
+        },
+        {
+          "id": 49,
+          "pergunta": "O que é um event-driven architecture (EDA)?",
+          "resposta": "EDA é um padrão onde a comunicação entre componentes ocorre via eventos assíncronos. Produtores publicam eventos, consumidores reagem a eles. Benefícios: desacoplamento, escalabilidade, resiliência. Usado com Kafka, RabbitMQ, EventBridge."
+        },
+        {
+          "id": 50,
+          "pergunta": "O que é um API Gateway e quais suas funções?",
+          "resposta": "API Gateway é um ponto único de entrada para APIs, oferecendo: roteamento, rate limiting, autenticação, SSL termination, cache, transformação de protocolos, logging e circuit breaking. Exemplos: Kong, AWS API Gateway, NGINX, Traefik."
+        },
+        {
+          "id": 51,
+          "pergunta": "O que é um service mesh (ex: Istio, Linkerd)?",
+          "resposta": "Service mesh é uma camada de infraestrutura dedicada para comunicação entre microsserviços, usando sidecar proxies (Envoy). Oferece: mTLS, traffic splitting, retries, observabilidade e políticas de segurança sem alterar o código da aplicação."
+        },
+        {
+          "id": 52,
+          "pergunta": "O que é um distributed tracing e qual ferramenta usar?",
+          "resposta": "Distributed tracing rastreia uma requisição através de múltiplos serviços, mostrando latência em cada hop. Essencial para debug em microsserviços. Ferramentas: Jaeger, Zipkin, AWS X-Ray, OpenTelemetry (padrão unificado)."
+        },
+        {
+          "id": 53,
+          "pergunta": "O que é CQRS (Command Query Responsibility Segregation)?",
+          "resposta": "CQRS separa operações de leitura (queries) de operações de escrita (commands), permitindo otimizar cada um independentemente. Leituras podem usar bancos otimizados para consulta (Elasticsearch, Redis) enquanto escritas usam o banco transacional principal."
+        },
+        {
+          "id": 54,
+          "pergunta": "O que é um saga pattern em transações distribuídas?",
+          "resposta": "Saga gerencia transações longas em microsserviços, onde cada serviço executa uma transação local e publica um evento para o próximo. Se falhar, executa compensações (rollback lógico). Tipos: coreografia (eventos) e orquestração (coordenador central)."
+        }
+      ]
+    },
+    "cloud_computing": {
+      "descricao": "Arquitetura de nuvem enterprise, FinOps e observabilidade",
+      "questoes": [
+        {
+          "id": 55,
+          "pergunta": "O que é FinOps e qual seu objetivo?",
+          "resposta": "FinOps é uma prática cultural e técnica de gerenciamento financeiro em nuvem, alinhando engenharia, finanças e negócios para otimizar custos, aumentar previsibilidade e maximizar valor dos investimentos em cloud."
+        },
+        {
+          "id": 56,
+          "pergunta": "O que é um service catalog em nuvem enterprise?",
+          "resposta": "Service catalog é um catálogo padronizado de serviços de TI aprovados que usuários podem provisionar via self-service, com governança, compliance e custos pré-configurados. Reduz shadow IT e acelera entregas."
+        },
+        {
+          "id": 57,
+          "pergunta": "O que é um landing zone em AWS/Azure/GCP?",
+          "resposta": "Landing zone é uma arquitetura base pré-configurada em nuvem com contas, redes, segurança, logging e governança prontos para receber workloads. Acelera a adoção de nuvem com padrões corporativos já estabelecidos."
+        },
+        {
+          "id": 58,
+          "pergunta": "O que é chaos engineering e qual ferramenta usar?",
+          "resposta": "Chaos engineering testa a resiliência de sistemas introduzindo falhas controladas (derrubar instâncias, simular latência, cortar rede) para descobrir pontos fracos antes que ocorram em produção. Ferramentas: Chaos Monkey, Gremlin, Litmus, AWS Fault Injection Simulator."
+        },
+        {
+          "id": 59,
+          "pergunta": "O que é um data mesh e como difere de data lake?",
+          "resposta": "Data mesh é uma arquitetura descentralizada onde domínios de negócio são responsáveis por seus próprios dados como produtos, com plataforma federada e governança. Difere de data lake centralizado, promovendo autonomia e escala organizacional."
+        },
+        {
+          "id": 60,
+          "pergunta": "O que é GitOps e qual ferramenta implementa?",
+          "resposta": "GitOps usa repositórios Git como fonte única de verdade para infraestrutura e aplicações. Qualquer mudança no Git é automaticamente sincronizada com o ambiente. Ferramentas: ArgoCD, Flux, Rancher Fleet."
+        },
+        {
+          "id": 61,
+          "pergunta": "O que é um spot instance e qual o risco?",
+          "resposta": "Spot instances são instâncias de nuvem não utilizadas vendidas com desconto de até 90%, mas podem ser interrompidas a qualquer momento com poucos minutos de aviso. Ideal para workloads tolerantes a falhas: batch processing, CI/CD, análise de big data."
+        },
+        {
+          "id": 62,
+          "pergunta": "O que é um egress charge em nuvem e como minimizá-lo?",
+          "resposta": "Egress charge é o custo de transferir dados para fora da nuvem ou entre regiões. Para minimizar: usar CDN, compressão de dados, arquitetura multi-region com dados locais, transferência direta entre serviços do mesmo provedor, negociação de committed use discounts."
+        }
+      ]
+    },
+    "suporte_tecnico": {
+      "descricao": "Governança de TI, SRE e operações enterprise",
+      "questoes": [
+        {
+          "id": 63,
+          "pergunta": "O que é SRE (Site Reliability Engineering) e como difere de DevOps?",
+          "resposta": "SRE é uma disciplina que aplica princípios de engenharia de software para operações de infraestrutura, com foco em confiabilidade, SLIs/SLOs/SLAs e automação. DevOps é uma cultura mais ampla de colaboração entre dev e ops. SRE é uma implementação específica de DevOps, popularizada pelo Google."
+        },
+        {
+          "id": 64,
+          "pergunta": "O que é observabilidade e quais os três pilares?",
+          "resposta": "Observabilidade é a capacidade de entender o estado interno de um sistema a partir de seus outputs externos. Os três pilares são: Logs (eventos textuais), Métricas (dados numéricos agregados) e Traces (fluxo de requisições). Alguns adicionam Profiles como quarto pilar."
+        },
+        {
+          "id": 65,
+          "pergunta": "O que é um runbook e um playbook em operações de TI?",
+          "resposta": "Runbook é um documento procedural passo a passo para executar tarefas rotineiras (backup, deploy). Playbook é um guia de resposta a incidentes específicos (como reagir a um ransomware), incluindo decisões, comunicação e escalonamento."
+        },
+        {
+          "id": 66,
+          "pergunta": "O que é um post-mortem e qual sua importância?",
+          "resposta": "Post-mortem é uma análise estruturada após um incidente, focada em identificar causas raiz (não culpados), documentar lições aprendidas e implementar ações preventivas. Cultura de blameless post-mortem é essencial para melhoria contínua."
+        },
+        {
+          "id": 67,
+          "pergunta": "O que é um BCP (Business Continuity Plan)?",
+          "resposta": "BCP é um plano estratégico que garante a continuidade das operações críticas do negócio durante e após desastres. Abrange TI, pessoas, processos, instalações e comunicação, indo além do DRP que foca apenas em recuperação de sistemas."
+        },
+        {
+          "id": 68,
+          "pergunta": "O que é um CMDB federado e por que é usado em grandes empresas?",
+          "resposta": "CMDB federado integra dados de múltiplas fontes (cloud, containers, monitoramento, AD) em uma visão unificada sem duplicar dados. É usado em grandes empresas porque nenhuma ferramenta única consegue descobrir e gerenciar toda a infraestrutura híbrida."
+        },
+        {
+          "id": 69,
+          "pergunta": "O que é um AIOps (Artificial Intelligence for IT Operations)?",
+          "resposta": "AIOps usa machine learning para analisar grandes volumes de dados de operações de TI (logs, métricas, eventos), detectar anomalias, correlacionar incidentes, prever falhas e automatizar respostas, reduzindo o tempo de resolução e alert fatigue."
+        },
+        {
+          "id": 70,
+          "pergunta": "O que é um golden image e como é usado em provisionamento?",
+          "resposta": "Golden image é uma imagem de sistema operacional pré-configurada, hardenizada e padronizada com patches, agentes de monitoramento e políticas de segurança. É usada para provisionar VMs e containers de forma consistente e automatizada via Packer, Terraform ou cloud-init."
+        }
+      ]
+    }
+  }
+}

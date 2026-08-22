@@ -1,0 +1,371 @@
+{
+  "titulo": "Prova de TI - Nível Intermediário",
+  "nivel": "intermediário",
+  "duracao_minutos": 60,
+  "nota_corte": 70,
+  "total_questoes": 25,
+  "instrucoes": "Leia cada questão com atenção. Questões de múltipla escolha possuem apenas uma alternativa correta. Questões de associação devem ser respondidas com a letra correspondente.",
+  "questoes": [
+    {
+      "id": 1,
+      "tipo": "multipla_escolha",
+      "categoria": "hardware",
+      "pergunta": "Qual a principal vantagem do protocolo NVMe sobre SATA para SSDs?",
+      "alternativas": {
+        "A": "Maior capacidade de armazenamento",
+        "B": "Menor consumo de energia em standby",
+        "C": "Maior velocidade de transferência via interface PCIe com múltiplas filas de comandos",
+        "D": "Compatibilidade universal com todas as placas-mãe",
+        "E": "Maior resistência a impactos físicos"
+      },
+      "resposta_correta": "C",
+      "explicacao": "NVMe (Non-Volatile Memory Express) é um protocolo otimizado para SSDs via PCIe, oferecendo até 7x mais velocidade que SATA devido às múltiplas filas de comandos e menor latência."
+    },
+    {
+      "id": 2,
+      "tipo": "multipla_escolha",
+      "categoria": "hardware",
+      "pergunta": "Em um RAID 5 com 4 discos de 1TB cada, qual a capacidade útil disponível?",
+      "alternativas": {
+        "A": "4 TB",
+        "B": "3 TB",
+        "C": "2 TB",
+        "D": "1 TB",
+        "E": "3,5 TB"
+      },
+      "resposta_correta": "B",
+      "explicacao": "RAID 5 usa paridade distribuída, perdendo a capacidade de 1 disco para redundância. Com 4 discos de 1TB, a capacidade útil é 3TB."
+    },
+    {
+      "id": 3,
+      "tipo": "multipla_escolha",
+      "categoria": "software",
+      "pergunta": "Qual a diferença fundamental entre um hipervisor Tipo 1 e Tipo 2?",
+      "alternativas": {
+        "A": "O Tipo 1 é mais barato que o Tipo 2",
+        "B": "O Tipo 1 roda diretamente no hardware (bare-metal), enquanto o Tipo 2 roda sobre um SO hospedeiro",
+        "C": "O Tipo 2 suporta mais sistemas operacionais guest",
+        "D": "O Tipo 1 só funciona em Linux",
+        "E": "Não há diferença prática entre eles"
+      },
+      "resposta_correta": "B",
+      "explicacao": "Hipervisor Tipo 1 (bare-metal) roda diretamente no hardware (ex: VMware ESXi, Hyper-V). Tipo 2 roda sobre um SO hospedeiro (ex: VirtualBox). Tipo 1 é mais eficiente."
+    },
+    {
+      "id": 4,
+      "tipo": "multipla_escolha",
+      "categoria": "software",
+      "pergunta": "O que é um container Docker e como difere de uma VM?",
+      "alternativas": {
+        "A": "Container emula hardware completo, VM compartilha o kernel",
+        "B": "Container compartilha o kernel do SO hospedeiro, sendo mais leve que uma VM",
+        "C": "Container é mais seguro que VM porque isola completamente o hardware",
+        "D": "VM é mais leve que container",
+        "E": "Não há diferença entre container e VM"
+      },
+      "resposta_correta": "B",
+      "explicacao": "Containers compartilham o kernel do SO hospedeiro, sendo mais leves e rápidos que VMs, que emulam hardware completo."
+    },
+    {
+      "id": 5,
+      "tipo": "multipla_escolha",
+      "categoria": "redes",
+      "pergunta": "No modelo OSI, em qual camada opera o protocolo HTTP?",
+      "alternativas": {
+        "A": "Camada 3 - Rede",
+        "B": "Camada 4 - Transporte",
+        "C": "Camada 5 - Sessão",
+        "D": "Camada 6 - Apresentação",
+        "E": "Camada 7 - Aplicação"
+      },
+      "resposta_correta": "E",
+      "explicacao": "HTTP opera na Camada 7 (Aplicação) do modelo OSI, que lida com protocolos de comunicação entre aplicações."
+    },
+    {
+      "id": 6,
+      "tipo": "multipla_escolha",
+      "categoria": "redes",
+      "pergunta": "Qual a principal diferença entre TCP e UDP?",
+      "alternativas": {
+        "A": "TCP é mais rápido que UDP",
+        "B": "TCP é orientado à conexão e garante entrega ordenada; UDP é sem conexão e não garante entrega",
+        "C": "UDP é usado apenas para e-mails",
+        "D": "TCP não suporta criptografia",
+        "E": "UDP é mais seguro que TCP"
+      },
+      "resposta_correta": "B",
+      "explicacao": "TCP é orientado à conexão, garante entrega ordenada e confiável. UDP é sem conexão, mais rápido mas não garante entrega."
+    },
+    {
+      "id": 7,
+      "tipo": "multipla_escolha",
+      "categoria": "redes",
+      "pergunta": "O que é NAT (Network Address Translation)?",
+      "alternativas": {
+        "A": "Um protocolo de criptografia de rede",
+        "B": "Um método que traduz IPs privados em um único IP público para acesso à internet",
+        "C": "Um tipo de cabo de rede",
+        "D": "Um sistema de detecção de intrusão",
+        "E": "Um protocolo de roteamento dinâmico"
+      },
+      "resposta_correta": "B",
+      "explicacao": "NAT traduz endereços IP privados de uma rede local em um único IP público, permitindo que múltiplos dispositivos compartilhem uma conexão externa."
+    },
+    {
+      "id": 8,
+      "tipo": "multipla_escolha",
+      "categoria": "seguranca_informacao",
+      "pergunta": "O que é um ataque Man-in-the-Middle (MitM)?",
+      "alternativas": {
+        "A": "Um ataque que sobrecarrega servidores com tráfego massivo",
+        "B": "Um ataque onde o invasor intercepta a comunicação entre duas partes sem que percebam",
+        "C": "Um ataque que criptografa arquivos e exige resgate",
+        "D": "Um ataque que explora vulnerabilidades em drivers",
+        "E": "Um ataque que usa força bruta para adivinhar senhas"
+      },
+      "resposta_correta": "B",
+      "explicacao": "MitM é um ataque onde o invasor intercepta e possivelmente altera a comunicação entre duas partes sem que elas percebam."
+    },
+    {
+      "id": 9,
+      "tipo": "multipla_escolha",
+      "categoria": "seguranca_informacao",
+      "pergunta": "O que é criptografia assimétrica?",
+      "alternativas": {
+        "A": "Usa uma única chave para criptografar e descriptografar",
+        "B": "Usa um par de chaves (pública e privada) para criptografia e assinaturas digitais",
+        "C": "Não usa chaves, apenas algoritmos de hash",
+        "D": "É mais rápida que criptografia simétrica",
+        "E": "Só funciona em redes locais"
+      },
+      "resposta_correta": "B",
+      "explicacao": "Criptografia assimétrica usa um par de chaves (pública e privada). A pública criptografa; a privada descriptografa. É usada em TLS/SSL e assinaturas digitais."
+    },
+    {
+      "id": 10,
+      "tipo": "multipla_escolha",
+      "categoria": "seguranca_informacao",
+      "pergunta": "O que é um SIEM?",
+      "alternativas": {
+        "A": "Um tipo de firewall de próxima geração",
+        "B": "Uma plataforma que coleta, correlaciona e analisa logs e eventos de segurança em tempo real",
+        "C": "Um protocolo de criptografia quântica",
+        "D": "Um sistema de backup automatizado",
+        "E": "Um tipo de antivírus baseado em nuvem"
+      },
+      "resposta_correta": "B",
+      "explicacao": "SIEM (Security Information and Event Management) coleta, correlaciona e analisa logs de toda a infraestrutura para detectar ameaças e investigar incidentes."
+    },
+    {
+      "id": 11,
+      "tipo": "multipla_escolha",
+      "categoria": "banco_de_dados",
+      "pergunta": "Qual a função de um índice (index) em um banco de dados?",
+      "alternativas": {
+        "A": "Criptografar os dados da tabela",
+        "B": "Acelerar consultas em colunas específicas, funcionando como o índice de um livro",
+        "C": "Criar cópias de segurança automáticas",
+        "D": "Restringir o acesso de usuários não autorizados",
+        "E": "Compactar os dados para economizar espaço"
+      },
+      "resposta_correta": "B",
+      "explicacao": "Um índice acelera consultas em colunas específicas, mas pode diminuir a velocidade de INSERT/UPDATE/DELETE."
+    },
+    {
+      "id": 12,
+      "tipo": "multipla_escolha",
+      "categoria": "banco_de_dados",
+      "pergunta": "O que significa ACID em transações de banco de dados?",
+      "alternativas": {
+        "A": "Automated, Concurrent, Integrated, Distributed",
+        "B": "Atomicidade, Consistência, Isolamento, Durabilidade",
+        "C": "Access, Control, Integrity, Data",
+        "D": "Application, Cache, Index, Database",
+        "E": "Authentication, Compression, Isolation, Decryption"
+      },
+      "resposta_correta": "B",
+      "explicacao": "ACID: Atomicidade (tudo ou nada), Consistência (dados válidos), Isolamento (transações não interferem), Durabilidade (dados persistem após falhas)."
+    },
+    {
+      "id": 13,
+      "tipo": "multipla_escolha",
+      "categoria": "programacao",
+      "pergunta": "O que é uma REST API?",
+      "alternativas": {
+        "A": "Um tipo de banco de dados NoSQL",
+        "B": "Um estilo arquitetural para APIs HTTP baseado em recursos identificados por URIs, stateless e cacheable",
+        "C": "Um protocolo de comunicação em tempo real",
+        "D": "Um framework de desenvolvimento mobile",
+        "E": "Um sistema de versionamento de código"
+      },
+      "resposta_correta": "B",
+      "explicacao": "REST é um estilo arquitetural para APIs HTTP com princípios: cliente-servidor, stateless, cacheable, interface uniforme (URIs) e sistema em camadas."
+    },
+    {
+      "id": 14,
+      "tipo": "multipla_escolha",
+      "categoria": "programacao",
+      "pergunta": "O que é CI/CD?",
+      "alternativas": {
+        "A": "Um tipo de banco de dados distribuído",
+        "B": "Uma prática DevOps que automatiza integração, teste e deploy de código",
+        "C": "Um protocolo de criptografia de dados",
+        "D": "Um sistema de monitoramento de rede",
+        "E": "Um framework de machine learning"
+      },
+      "resposta_correta": "B",
+      "explicacao": "CI/CD automatiza a integração e teste de código (CI) e o deploy para ambientes de staging/produção (CD), acelerando entregas."
+    },
+    {
+      "id": 15,
+      "tipo": "multipla_escolha",
+      "categoria": "cloud_computing",
+      "pergunta": "O que é Kubernetes (K8s)?",
+      "alternativas": {
+        "A": "Um banco de dados distribuído",
+        "B": "Uma plataforma de orquestração de containers que automatiza deploy, escalonamento e gerenciamento",
+        "C": "Um sistema operacional para servidores",
+        "D": "Um protocolo de comunicação segura",
+        "E": "Um tipo de firewall de nuvem"
+      },
+      "resposta_correta": "B",
+      "explicacao": "Kubernetes é uma plataforma open-source de orquestração de containers que automatiza deploy, escalonamento e gerenciamento de aplicações containerizadas."
+    },
+    {
+      "id": 16,
+      "tipo": "multipla_escolha",
+      "categoria": "cloud_computing",
+      "pergunta": "Qual a diferença entre escalabilidade vertical e horizontal?",
+      "alternativas": {
+        "A": "Vertical adiciona mais máquinas; horizontal aumenta recursos de uma única máquina",
+        "B": "Vertical aumenta recursos de uma única máquina; horizontal adiciona mais máquinas ao cluster",
+        "C": "Não há diferença entre elas",
+        "D": "Vertical é mais barata que horizontal em todos os cenários",
+        "E": "Horizontal só funciona em nuvem pública"
+      },
+      "resposta_correta": "B",
+      "explicacao": "Escalabilidade vertical (scale up) aumenta recursos de uma máquina. Horizontal (scale out) adiciona mais máquinas ao cluster."
+    },
+    {
+      "id": 17,
+      "tipo": "multipla_escolha",
+      "categoria": "suporte_tecnico",
+      "pergunta": "O que é um CMDB?",
+      "alternativas": {
+        "A": "Um protocolo de comunicação de rede",
+        "B": "Um banco de dados que armazena informações sobre todos os componentes de TI e seus relacionamentos",
+        "C": "Um tipo de antivírus corporativo",
+        "D": "Um sistema de backup em nuvem",
+        "E": "Um framework de desenvolvimento ágil"
+      },
+      "resposta_correta": "B",
+      "explicacao": "CMDB (Configuration Management Database) armazena informações sobre hardware, software, serviços e seus relacionamentos, servindo como fonte única de verdade."
+    },
+    {
+      "id": 18,
+      "tipo": "multipla_escolha",
+      "categoria": "suporte_tecnico",
+      "pergunta": "O que significa RTO em um plano de recuperação de desastres (DRP)?",
+      "alternativas": {
+        "A": "Return To Office",
+        "B": "Recovery Time Objective - tempo máximo aceitável para recuperar um sistema",
+        "C": "Real-Time Operations",
+        "D": "Remote Transfer Output",
+        "E": "Resource Tracking Objective"
+      },
+      "resposta_correta": "B",
+      "explicacao": "RTO (Recovery Time Objective) é o tempo máximo aceitável para recuperar um sistema após um desastre. RPO é o ponto de recuperação (quanto dados podem ser perdidos)."
+    },
+    {
+      "id": 19,
+      "tipo": "associacao",
+      "categoria": "redes",
+      "pergunta": "Associe os conceitos de rede às suas descrições:",
+      "itens": {
+        "1": "VLAN",
+        "2": "DHCP",
+        "3": "DNS",
+        "4": "NAT"
+      },
+      "opcoes": {
+        "A": "Traduz nomes de domínio em endereços IP",
+        "B": "Atribui endereços IP automaticamente aos dispositivos",
+        "C": "Divide uma rede física em redes lógicas isoladas",
+        "D": "Traduz IPs privados em IP público"
+      },
+      "resposta_correta": {
+        "1": "C",
+        "2": "B",
+        "3": "A",
+        "4": "D"
+      },
+      "explicacao": "VLAN isola redes logicamente; DHCP atribui IPs automaticamente; DNS traduz domínios em IPs; NAT traduz IPs privados em público."
+    },
+    {
+      "id": 20,
+      "tipo": "verdadeiro_falso",
+      "categoria": "seguranca_informacao",
+      "pergunta": "Um WAF (Web Application Firewall) protege contra ataques como SQL Injection e XSS.",
+      "resposta_correta": "VERDADEIRO",
+      "explicacao": "WAF é um firewall específico para aplicações web que monitora e bloqueia tráfego HTTP malicioso, incluindo SQL Injection, XSS e CSRF."
+    },
+    {
+      "id": 21,
+      "tipo": "verdadeiro_falso",
+      "categoria": "hardware",
+      "pergunta": "A UEFI substituiu a BIOS tradicional e oferece suporte a discos maiores que 2TB.",
+      "resposta_correta": "VERDADEIRO",
+      "explicacao": "UEFI oferece interface gráfica, suporte a GPT (discos > 2TB), boot mais rápido e Secure Boot, substituindo a BIOS legada."
+    },
+    {
+      "id": 22,
+      "tipo": "verdadeiro_falso",
+      "categoria": "programacao",
+      "pergunta": "Um framework inverte o controle (IoC) e chama o código do desenvolvedor, ao contrário de uma biblioteca.",
+      "resposta_correta": "VERDADEIRO",
+      "explicacao": "Framework fornece estrutura completa com inversão de controle (IoC). Biblioteca é um conjunto de funções que o desenvolvedor chama quando precisa."
+    },
+    {
+      "id": 23,
+      "tipo": "multipla_escolha",
+      "categoria": "banco_de_dados",
+      "pergunta": "Qual JOIN retorna apenas os registros que têm correspondência em ambas as tabelas?",
+      "alternativas": {
+        "A": "LEFT JOIN",
+        "B": "RIGHT JOIN",
+        "C": "FULL OUTER JOIN",
+        "D": "INNER JOIN",
+        "E": "CROSS JOIN"
+      },
+      "resposta_correta": "D",
+      "explicacao": "INNER JOIN retorna apenas registros com correspondência em ambas as tabelas. LEFT/RIGHT retornam todos de uma tabela + correspondências da outra."
+    },
+    {
+      "id": 24,
+      "tipo": "multipla_escolha",
+      "categoria": "cloud_computing",
+      "pergunta": "O que é serverless computing?",
+      "alternativas": {
+        "A": "Um modelo onde o cliente gerencia todos os servidores fisicamente",
+        "B": "Um modelo onde o provedor gerencia toda a infraestrutura e o desenvolvedor apenas escreve código em funções",
+        "C": "Um protocolo de comunicação sem fio",
+        "D": "Um tipo de banco de dados sem servidor",
+        "E": "Um sistema operacional sem interface gráfica"
+      },
+      "resposta_correta": "B",
+      "explicacao": "Serverless é um modelo onde o provedor gerencia toda a infraestrutura. O cliente paga apenas pelo tempo de execução do código (ex: AWS Lambda)."
+    },
+    {
+      "id": 25,
+      "tipo": "dissertativa",
+      "categoria": "seguranca_informacao",
+      "pergunta": "Explique o modelo Zero Trust (Confiança Zero) e por que ele está sendo adotado por empresas modernas.",
+      "resposta_esperada": "Zero Trust é um modelo de segurança que assume que nenhum usuário ou dispositivo é confiável por padrão, mesmo dentro da rede corporativa. Exige verificação contínua de identidade, dispositivo e contexto para cada acesso. Está sendo adotado porque a perimetrização tradicional (firewall + VPN) não é mais suficiente com trabalho remoto, cloud e BYOD.",
+      "criterios_avaliacao": [
+        "Definição de Zero Trust",
+        "Mencionar 'nunca confiar, sempre verificar'",
+        "Citar pelo menos um motivo de adoção (remoto, cloud, BYOD)"
+      ]
+    }
+  ]
+}

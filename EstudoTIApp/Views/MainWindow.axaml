@@ -1,0 +1,37 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="EstudoTIApp.Views.MainWindow"
+        Title="Aulas de TI - Master"
+        Width="500" Height="650"
+        Background="#171717">
+
+    <StackPanel Margin="25" Spacing="15">
+        <!-- Cabeçalho com Nota e Progresso -->
+        <Grid ColumnDefinitions="*,Auto">
+            <TextBlock Name="TxtTitulo" Text="PROVA DE TI" Foreground="#00d2ff" FontSize="18" FontWeight="Bold"/>
+            <TextBlock Name="TxtNota" Grid.Column="1" Text="Nota: 0.0" Foreground="Gold" FontSize="18" FontWeight="Bold"/>
+        </Grid>
+
+        <!-- Barra de Progresso -->
+        <ProgressBar Name="BarraProgresso" Minimum="0" Maximum="100" Value="0" 
+                     Height="12" Foreground="#00d2ff" Background="#333" CornerRadius="5"/>
+
+        <!-- Card da Pergunta -->
+        <Border Background="#252525" Padding="20" CornerRadius="15" BorderBrush="#333" BorderThickness="1">
+            <StackPanel Spacing="10">
+                <TextBlock Name="TxtCategoria" Foreground="Gray" FontSize="12" Text="CATEGORIA"/>
+                <TextBlock Name="TxtPergunta" Text="Carregando..." Foreground="White" FontSize="18" TextWrapping="Wrap" HorizontalAlignment="Center"/>
+            </StackPanel>
+        </Border>
+
+        <!-- Área dos Botões -->
+        <ScrollViewer Height="250">
+            <StackPanel Name="ContainerBotoes" Spacing="8"/>
+        </ScrollViewer>
+
+        <!-- Explicação (Invisível até responder) -->
+        <Border Name="BorderExplicacao" Background="#1e3a5f" Padding="15" CornerRadius="10" IsVisible="False">
+            <TextBlock Name="TxtExplicacao" Foreground="White" FontSize="13" TextWrapping="Wrap"/>
+        </Border>
+    </StackPanel>
+</Window>

@@ -1,0 +1,347 @@
+{
+  "titulo": "TI - Tecnologia da Informação - Nível Básico",
+  "nivel": "básico",
+  "total_questoes": 60,
+  "categorias": {
+    "hardware": {
+      "descricao": "Componentes físicos de computadores",
+      "questoes": [
+        {
+          "id": 1,
+          "pergunta": "O que é a CPU (Unidade Central de Processamento)?",
+          "resposta": "A CPU é o 'cérebro' do computador. É o componente responsável por executar instruções e processar dados de todos os programas e tarefas do sistema."
+        },
+        {
+          "id": 2,
+          "pergunta": "Qual a diferença entre RAM e ROM?",
+          "resposta": "RAM (Memória de Acesso Aleatório) é volátil — perde os dados quando o computador é desligado e armazena dados temporários em execução. ROM (Memória Somente de Leitura) é não-volátil — mantém dados permanentes, como o firmware da placa-mãe."
+        },
+        {
+          "id": 3,
+          "pergunta": "O que é um HDD e qual a diferença para um SSD?",
+          "resposta": "HDD (Hard Disk Drive) usa discos magnéticos giratórios para armazenar dados — é mais barato, mas mais lento e frágil. SSD (Solid State Drive) usa memória flash sem partes móveis — é mais rápido, silencioso e resistente a impactos."
+        },
+        {
+          "id": 4,
+          "pergunta": "O que é a placa-mãe (motherboard)?",
+          "resposta": "A placa-mãe é a placa principal do computador que conecta e permite a comunicação entre todos os componentes: CPU, memória RAM, disco, placa de vídeo, etc."
+        },
+        {
+          "id": 5,
+          "pergunta": "Para que serve a placa de vídeo (GPU)?",
+          "resposta": "A GPU (Unidade de Processamento Gráfico) processa imagens, vídeos e gráficos 3D. É essencial para jogos, edição de vídeo e tarefas que exigem alto poder gráfico."
+        },
+        {
+          "id": 6,
+          "pergunta": "O que é a fonte de alimentação (PSU)?",
+          "resposta": "A PSU (Power Supply Unit) converte a energia elétrica da tomada em tensões adequadas para alimentar todos os componentes do computador de forma segura."
+        },
+        {
+          "id": 7,
+          "pergunta": "O que significa resolução de tela (ex: 1920x1080)?",
+          "resposta": "Resolução indica a quantidade de pixels na tela. 1920x1080 significa 1920 pixels na horizontal e 1080 na vertical — quanto maior, mais detalhada a imagem."
+        },
+        {
+          "id": 8,
+          "pergunta": "O que é um periférico?",
+          "resposta": "Periféricos são dispositivos externos conectados ao computador para entrada ou saída de dados, como teclado, mouse, monitor, impressora e webcam."
+        }
+      ]
+    },
+    "software": {
+      "descricao": "Programas e sistemas operacionais",
+      "questoes": [
+        {
+          "id": 9,
+          "pergunta": "Qual a diferença entre software e hardware?",
+          "resposta": "Hardware são as partes físicas do computador (peças que você pode tocar). Software são os programas e instruções que dizem ao hardware o que fazer."
+        },
+        {
+          "id": 10,
+          "pergunta": "O que é um sistema operacional?",
+          "resposta": "O sistema operacional (SO) é o software principal que gerencia o hardware, executa programas e fornece a interface entre o usuário e o computador. Exemplos: Windows, Linux, macOS."
+        },
+        {
+          "id": 11,
+          "pergunta": "O que é software livre (open source)?",
+          "resposta": "Software livre é aquele cujo código-fonte é público e pode ser usado, modificado e distribuído por qualquer pessoa. Exemplos: Linux, LibreOffice, Firefox."
+        },
+        {
+          "id": 12,
+          "pergunta": "O que é um driver?",
+          "resposta": "Um driver é um software que permite ao sistema operacional se comunicar e controlar um hardware específico, como impressora, placa de vídeo ou mouse."
+        },
+        {
+          "id": 13,
+          "pergunta": "O que é um aplicativo (app)?",
+          "resposta": "Um aplicativo é um software desenvolvido para realizar tarefas específicas para o usuário, como navegar na internet, editar textos ou assistir vídeos."
+        },
+        {
+          "id": 14,
+          "pergunta": "Qual a diferença entre 32 bits e 64 bits?",
+          "resposta": "Sistemas de 64 bits podem processar mais dados por ciclo, usar mais memória RAM (acima de 4GB) e executar programas mais complexos do que sistemas de 32 bits."
+        },
+        {
+          "id": 15,
+          "pergunta": "O que é uma atualização de software (update)?",
+          "resposta": "Uma atualização é uma nova versão do software que corrige bugs, melhora a segurança, adiciona funcionalidades ou otimiza o desempenho."
+        },
+        {
+          "id": 16,
+          "pergunta": "O que é um navegador de internet (browser)?",
+          "resposta": "Um navegador é um software usado para acessar e visualizar páginas da web. Exemplos: Google Chrome, Mozilla Firefox, Microsoft Edge, Safari."
+        }
+      ]
+    },
+    "redes": {
+      "descricao": "Conectividade e comunicação entre dispositivos",
+      "questoes": [
+        {
+          "id": 17,
+          "pergunta": "O que é uma rede de computadores?",
+          "resposta": "Uma rede de computadores é um conjunto de dispositivos (computadores, servidores, impressoras) interconectados para compartilhar recursos, dados e serviços."
+        },
+        {
+          "id": 18,
+          "pergunta": "Qual a diferença entre LAN, MAN e WAN?",
+          "resposta": "LAN (Local Area Network) cobre uma área pequena, como uma casa ou escritório. MAN (Metropolitan Area Network) cobre uma cidade. WAN (Wide Area Network) cobre grandes distâncias, como países ou continentes — a internet é a maior WAN."
+        },
+        {
+          "id": 19,
+          "pergunta": "O que é um IP (Protocolo de Internet)?",
+          "resposta": "O IP é um endereço numérico único atribuído a cada dispositivo em uma rede, permitindo que ele seja identificado e localize outros dispositivos. Exemplo: 192.168.1.1"
+        },
+        {
+          "id": 20,
+          "pergunta": "Qual a diferença entre IP dinâmico e IP estático?",
+          "resposta": "IP dinâmico muda automaticamente toda vez que o dispositivo se conecta à rede. IP estático é fixo e permanece o mesmo, sendo útil para servidores e impressoras de rede."
+        },
+        {
+          "id": 21,
+          "pergunta": "O que é um roteador (router)?",
+          "resposta": "Um roteador é um dispositivo que direciona o tráfego de dados entre redes diferentes, como entre sua rede local (LAN) e a internet (WAN). Também pode fornecer Wi-Fi."
+        },
+        {
+          "id": 22,
+          "pergunta": "O que é um switch de rede?",
+          "resposta": "Um switch é um dispositivo que conecta vários dispositivos dentro da mesma rede local (LAN), permitindo que eles se comuniquem entre si de forma eficiente."
+        },
+        {
+          "id": 23,
+          "pergunta": "O que é Wi-Fi?",
+          "resposta": "Wi-Fi é uma tecnologia que permite a conexão sem fio à internet ou a uma rede local usando ondas de rádio, eliminando a necessidade de cabos."
+        },
+        {
+          "id": 24,
+          "pergunta": "O que é DNS (Sistema de Nomes de Domínio)?",
+          "resposta": "O DNS traduz nomes de domínio legíveis por humanos (como google.com) em endereços IP numéricos que os computadores usam para se localizar na internet."
+        },
+        {
+          "id": 25,
+          "pergunta": "O que é um cabo Ethernet?",
+          "resposta": "O cabo Ethernet é um cabo de rede (geralmente RJ-45) usado para conectar dispositivos fisicamente a uma rede, oferecendo conexão mais estável e rápida que o Wi-Fi."
+        },
+        {
+          "id": 26,
+          "pergunta": "O que significa largura de banda (bandwidth)?",
+          "resposta": "Largura de banda é a capacidade máxima de transmissão de dados de uma conexão de rede em um determinado período, geralmente medida em Mbps ou Gbps."
+        }
+      ]
+    },
+    "seguranca_informacao": {
+      "descricao": "Proteção de dados e sistemas",
+      "questoes": [
+        {
+          "id": 27,
+          "pergunta": "O que é um vírus de computador?",
+          "resposta": "Um vírus é um programa malicioso que se replica infectando arquivos e sistemas, podendo causar danos, roubar dados ou comprometer o funcionamento do computador."
+        },
+        {
+          "id": 28,
+          "pergunta": "Qual a diferença entre vírus, worm e trojan?",
+          "resposta": "Vírus precisa de um arquivo hospedeiro para se espalhar. Worm se replica sozinho pela rede sem precisar de arquivo hospedeiro. Trojan se disfarça de software legítimo para enganar o usuário e abrir brechas de segurança."
+        },
+        {
+          "id": 29,
+          "pergunta": "O que é um firewall?",
+          "resposta": "Um firewall é uma barreira de segurança que monitora e controla o tráfego de rede, permitindo ou bloqueando conexões com base em regras de segurança predefinidas."
+        },
+        {
+          "id": 30,
+          "pergunta": "O que é phishing?",
+          "resposta": "Phishing é uma técnica de engenharia social onde criminosos se passam por entidades confiáveis (bancos, empresas) para enganar usuários e roubar senhas e dados pessoais."
+        },
+        {
+          "id": 31,
+          "pergunta": "O que é criptografia?",
+          "resposta": "Criptografia é o processo de converter dados legíveis em um formato ilegível (código) para proteger a informação, garantindo que apenas pessoas autorizadas possam lê-la."
+        },
+        {
+          "id": 32,
+          "pergunta": "O que é autenticação de dois fatores (2FA)?",
+          "resposta": "2FA é um método de segurança que exige duas formas de verificação para acessar uma conta: algo que você sabe (senha) + algo que você tem (código no celular) ou algo que você é (biometria)."
+        },
+        {
+          "id": 33,
+          "pergunta": "O que é um backup?",
+          "resposta": "Backup é uma cópia de segurança dos dados armazenada em outro local (HD externo, nuvem) para recuperação em caso de perda, falha de hardware ou ataque cibernético."
+        },
+        {
+          "id": 34,
+          "pergunta": "O que é ransomware?",
+          "resposta": "Ransomware é um tipo de malware que criptografa os arquivos da vítima e exige um pagamento (resgate) para liberar o acesso aos dados."
+        },
+        {
+          "id": 35,
+          "pergunta": "O que é LGPD (Lei Geral de Proteção de Dados)?",
+          "resposta": "A LGPD é a lei brasileira (Lei nº 13.709/2018) que regula o tratamento de dados pessoais, garantindo direitos aos titulares e estabelecendo regras para empresas e órgãos públicos."
+        },
+        {
+          "id": 36,
+          "pergunta": "O que é engenharia social?",
+          "resposta": "Engenharia social é a manipulação psicológica de pessoas para que revelem informações confidenciais ou realizem ações que comprometam a segurança, como clicar em links maliciosos."
+        }
+      ]
+    },
+    "banco_de_dados": {
+      "descricao": "Armazenamento e organização de dados",
+      "questoes": [
+        {
+          "id": 37,
+          "pergunta": "O que é um banco de dados?",
+          "resposta": "Um banco de dados é uma coleção organizada de dados estruturados, armazenados eletronicamente, que permite consulta, inserção, atualização e exclusão de informações de forma eficiente."
+        },
+        {
+          "id": 38,
+          "pergunta": "Qual a diferença entre banco de dados relacional (SQL) e não-relacional (NoSQL)?",
+          "resposta": "Bancos relacionais (SQL) organizam dados em tabelas com linhas e colunas e usam linguagem SQL. Bancos não-relacionais (NoSQL) usam formatos mais flexíveis como documentos, grafos ou pares chave-valor."
+        },
+        {
+          "id": 39,
+          "pergunta": "O que é SQL?",
+          "resposta": "SQL (Structured Query Language) é a linguagem padrão usada para criar, consultar, atualizar e gerenciar dados em bancos de dados relacionais."
+        },
+        {
+          "id": 40,
+          "pergunta": "O que é uma chave primária (primary key)?",
+          "resposta": "Chave primária é um campo (ou conjunto de campos) que identifica de forma única cada registro em uma tabela de banco de dados, não podendo se repetir nem ser nulo."
+        },
+        {
+          "id": 41,
+          "pergunta": "O que é normalização de banco de dados?",
+          "resposta": "Normalização é o processo de organizar as tabelas e colunas de um banco de dados para eliminar redundâncias e dependências inadequadas, melhorando a integridade dos dados."
+        },
+        {
+          "id": 42,
+          "pergunta": "O que é um SGBD?",
+          "resposta": "SGBD (Sistema de Gerenciamento de Banco de Dados) é o software que permite criar, gerenciar e manipular bancos de dados. Exemplos: MySQL, PostgreSQL, Oracle, SQL Server."
+        }
+      ]
+    },
+    "programacao": {
+      "descricao": "Lógica e desenvolvimento de software",
+      "questoes": [
+        {
+          "id": 43,
+          "pergunta": "O que é lógica de programação?",
+          "resposta": "Lógica de programação é a técnica de organizar pensamentos e instruções de forma sequencial e lógica para resolver problemas e criar programas de computador."
+        },
+        {
+          "id": 44,
+          "pergunta": "O que é um algoritmo?",
+          "resposta": "Um algoritmo é uma sequência finita de passos bem definidos para resolver um problema ou realizar uma tarefa. É a base de qualquer programa de computador."
+        },
+        {
+          "id": 45,
+          "pergunta": "O que é uma variável em programação?",
+          "resposta": "Uma variável é um espaço na memória do computador usado para armazenar um valor que pode ser alterado durante a execução do programa."
+        },
+        {
+          "id": 46,
+          "pergunta": "O que é uma estrutura condicional (if/else)?",
+          "resposta": "Uma estrutura condicional permite que o programa tome decisões, executando diferentes blocos de código com base em uma condição ser verdadeira ou falsa."
+        },
+        {
+          "id": 47,
+          "pergunta": "O que é um loop (laço de repetição)?",
+          "resposta": "Um loop é uma estrutura que repete um bloco de código várias vezes até que uma condição seja atendida. Exemplos: for, while, do-while."
+        },
+        {
+          "id": 48,
+          "pergunta": "O que é um compilador?",
+          "resposta": "Um compilador é um programa que traduz o código-fonte escrito em uma linguagem de programação para código de máquina (binário) que o computador pode executar diretamente."
+        },
+        {
+          "id": 49,
+          "pergunta": "O que é Git?",
+          "resposta": "Git é um sistema de controle de versão distribuído que registra alterações em arquivos ao longo do tempo, permitindo recuperar versões anteriores e trabalhar em equipe de forma organizada."
+        },
+        {
+          "id": 50,
+          "pergunta": "O que é uma API?",
+          "resposta": "API (Interface de Programação de Aplicações) é um conjunto de regras e protocolos que permite que diferentes softwares se comuniquem e troquem dados entre si."
+        }
+      ]
+    },
+    "cloud_computing": {
+      "descricao": "Computação em nuvem",
+      "questoes": [
+        {
+          "id": 51,
+          "pergunta": "O que é computação em nuvem (cloud computing)?",
+          "resposta": "Cloud computing é o fornecimento de recursos de computação (servidores, armazenamento, bancos de dados, redes, software) pela internet, sob demanda e com pagamento pelo uso."
+        },
+        {
+          "id": 52,
+          "pergunta": "Qual a diferença entre IaaS, PaaS e SaaS?",
+          "resposta": "IaaS (Infraestrutura como Serviço) fornece servidores e redes virtuais. PaaS (Plataforma como Serviço) fornece ambiente para desenvolver aplicativos. SaaS (Software como Serviço) fornece aplicativos prontos para uso, como Gmail e Google Drive."
+        },
+        {
+          "id": 53,
+          "pergunta": "Quais são os principais provedores de nuvem?",
+          "resposta": "Os principais provedores são: Amazon Web Services (AWS), Microsoft Azure, Google Cloud Platform (GCP), IBM Cloud e Oracle Cloud."
+        },
+        {
+          "id": 54,
+          "pergunta": "O que é escalabilidade na nuvem?",
+          "resposta": "Escalabilidade é a capacidade de aumentar ou diminuir recursos de computação (servidores, memória, armazenamento) conforme a demanda, de forma automática e flexível."
+        },
+        {
+          "id": 55,
+          "pergunta": "O que é um servidor virtual na nuvem?",
+          "resposta": "Um servidor virtual é uma máquina simulada por software que roda em um servidor físico real na nuvem, funcionando como um computador independente com seu próprio sistema operacional."
+        }
+      ]
+    },
+    "suporte_tecnico": {
+      "descricao": "Atendimento e resolução de problemas de TI",
+      "questoes": [
+        {
+          "id": 56,
+          "pergunta": "O que é help desk?",
+          "resposta": "Help desk é o serviço de atendimento ao usuário responsável por registrar, acompanhar e resolver chamados técnicos relacionados a problemas de TI."
+        },
+        {
+          "id": 57,
+          "pergunta": "O que é ITIL?",
+          "resposta": "ITIL (Information Technology Infrastructure Library) é um conjunto de melhores práticas para gerenciamento de serviços de TI, focado em alinhar a TI às necessidades do negócio."
+        },
+        {
+          "id": 58,
+          "pergunta": "O que é troubleshooting?",
+          "resposta": "Troubleshooting é o processo sistemático de identificar, diagnosticar e resolver problemas técnicos em hardware, software ou redes."
+        },
+        {
+          "id": 59,
+          "pergunta": "O que é um ticket de suporte?",
+          "resposta": "Um ticket é um registro formal de uma solicitação ou problema reportado por um usuário ao setor de TI, usado para rastrear o atendimento até a resolução."
+        },
+        {
+          "id": 60,
+          "pergunta": "O que é SLA (Acordo de Nível de Serviço)?",
+          "resposta": "SLA é um contrato que define os níveis de qualidade e tempo de resposta esperados para um serviço de TI, estabelecendo metas e penalidades entre provedor e cliente."
+        }
+      ]
+    }
+  }
+}

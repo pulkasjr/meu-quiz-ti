@@ -1,0 +1,9 @@
+﻿Categoria,Questões,Tópicos Avançados
+**Hardware**,8,"Arquitetura x86/x64, RAID, DDR3/4/5, overclocking, UEFI vs BIOS, NVMe, SoC, virtualização VT-x/AMD-V"
+**Software**,8,"Kernel, MBR vs GPT, hipervisores Tipo 1/2, containers Docker, sistemas de arquivos, serviços/daemons, Active Directory, patches"
+**Redes**,10,"Modelo OSI (7 camadas), TCP vs UDP, NAT, DHCP (DORA), VLAN, máscara de sub-rede, CIDR, proxy, HTTPS/TLS, IPv6"
+**Segurança da Informação**,10,"DDoS, certificados SSL/TLS, criptografia simétrica/assimétrica, MitM, SIEM, pentest, hash, Zero Trust, WAF, compliance (ISO 27001, NIST, LGPD)"
+**Banco de Dados**,8,"Chave estrangeira, JOINs (INNER/LEFT/RIGHT/FULL), índices, ACID, triggers, stored procedures, sharding, deadlock"
+**Programação**,9,"POO (4 pilares), REST API, framework vs biblioteca, CI/CD, design patterns, webhooks, ORM, testes (unitário/integração/E2E), JSON"
+**Cloud Computing**,7,"Kubernetes, escala vertical/horizontal, IaC (Terraform), load balancer, serverless, CDN, multi-cloud"
+**Suporte Técnico**,5,"CMDB, ITSM, acesso remoto (RDP/VNC), monitoramento proativo, plano de recuperação de desastres (DRP)"

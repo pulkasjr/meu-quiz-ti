@@ -1,0 +1,286 @@
+{
+  "titulo": "Prova de TI - Nível Básico",
+  "nivel": "básico",
+  "duracao_minutos": 40,
+  "nota_corte": 70,
+  "total_questoes": 20,
+  "instrucoes": "Leia cada questão com atenção. Questões de múltipla escolha possuem apenas uma alternativa correta.",
+  "questoes": [
+    {
+      "id": 1,
+      "tipo": "multipla_escolha",
+      "categoria": "hardware",
+      "pergunta": "Qual componente é considerado o 'cérebro' do computador?",
+      "alternativas": {
+        "A": "Memória RAM",
+        "B": "Placa-mãe",
+        "C": "CPU (Unidade Central de Processamento)",
+        "D": "Disco rígido",
+        "E": "Placa de vídeo"
+      },
+      "resposta_correta": "C",
+      "explicacao": "A CPU é responsável por executar instruções e processar dados de todos os programas e tarefas do sistema."
+    },
+    {
+      "id": 2,
+      "tipo": "multipla_escolha",
+      "categoria": "hardware",
+      "pergunta": "Qual a principal diferença entre HDD e SSD?",
+      "alternativas": {
+        "A": "O HDD é mais rápido que o SSD",
+        "B": "O SSD usa memória flash sem partes móveis, sendo mais rápido e resistente",
+        "C": "O SSD usa discos magnéticos giratórios",
+        "D": "O HDD é mais caro que o SSD",
+        "E": "Não há diferença significativa entre eles"
+      },
+      "resposta_correta": "B",
+      "explicacao": "SSD usa memória flash sem partes móveis — é mais rápido, silencioso e resistente a impactos. HDD usa discos magnéticos giratórios."
+    },
+    {
+      "id": 3,
+      "tipo": "multipla_escolha",
+      "categoria": "software",
+      "pergunta": "O que é um sistema operacional?",
+      "alternativas": {
+        "A": "Um programa de edição de texto",
+        "B": "O software principal que gerencia hardware e executa programas",
+        "C": "Um tipo de vírus de computador",
+        "D": "Um componente físico do computador",
+        "E": "Um navegador de internet"
+      },
+      "resposta_correta": "B",
+      "explicacao": "O sistema operacional é o software principal que gerencia o hardware, executa programas e fornece a interface entre usuário e computador."
+    },
+    {
+      "id": 4,
+      "tipo": "multipla_escolha",
+      "categoria": "software",
+      "pergunta": "Qual a diferença entre software de 32 bits e 64 bits?",
+      "alternativas": {
+        "A": "O de 32 bits é mais moderno",
+        "B": "O de 64 bits pode usar mais de 4GB de RAM e processar mais dados por ciclo",
+        "C": "Não há diferença prática",
+        "D": "O de 32 bits é mais seguro",
+        "E": "O de 64 bits só funciona em Linux"
+      },
+      "resposta_correta": "B",
+      "explicacao": "Sistemas de 64 bits processam mais dados por ciclo, usam mais memória RAM (acima de 4GB) e executam programas mais complexos."
+    },
+    {
+      "id": 5,
+      "tipo": "multipla_escolha",
+      "categoria": "redes",
+      "pergunta": "O que significa LAN em redes de computadores?",
+      "alternativas": {
+        "A": "Large Area Network",
+        "B": "Local Area Network",
+        "C": "Long Area Network",
+        "D": "Linked Access Network",
+        "E": "Light Application Network"
+      },
+      "resposta_correta": "B",
+      "explicacao": "LAN (Local Area Network) cobre uma área pequena, como uma casa ou escritório."
+    },
+    {
+      "id": 6,
+      "tipo": "multipla_escolha",
+      "categoria": "redes",
+      "pergunta": "Qual a função do DNS na internet?",
+      "alternativas": {
+        "A": "Bloquear sites maliciosos",
+        "B": "Traduzir nomes de domínio em endereços IP",
+        "C": "Aumentar a velocidade da conexão",
+        "D": "Criptografar dados transmitidos",
+        "E": "Gerenciar senhas de usuários"
+      },
+      "resposta_correta": "B",
+      "explicacao": "O DNS traduz nomes de domínio legíveis por humanos (como google.com) em endereços IP numéricos que os computadores usam."
+    },
+    {
+      "id": 7,
+      "tipo": "multipla_escolha",
+      "categoria": "seguranca_informacao",
+      "pergunta": "O que é phishing?",
+      "alternativas": {
+        "A": "Um tipo de antivírus",
+        "B": "Uma técnica de engenharia social para roubar dados pessoais",
+        "C": "Um protocolo de rede seguro",
+        "D": "Um tipo de firewall",
+        "E": "Um método de backup automático"
+      },
+      "resposta_correta": "B",
+      "explicacao": "Phishing é uma técnica de engenharia social onde criminosos se passam por entidades confiáveis para enganar usuários e roubar dados."
+    },
+    {
+      "id": 8,
+      "tipo": "multipla_escolha",
+      "categoria": "seguranca_informacao",
+      "pergunta": "O que é um backup?",
+      "alternativas": {
+        "A": "Um tipo de vírus de computador",
+        "B": "Uma cópia de segurança dos dados armazenada em outro local",
+        "C": "Um programa de edição de imagens",
+        "D": "Um protocolo de comunicação",
+        "E": "Um tipo de memória RAM"
+      },
+      "resposta_correta": "B",
+      "explicacao": "Backup é uma cópia de segurança dos dados armazenada em outro local para recuperação em caso de perda ou ataque."
+    },
+    {
+      "id": 9,
+      "tipo": "multipla_escolha",
+      "categoria": "banco_de_dados",
+      "pergunta": "O que é SQL?",
+      "alternativas": {
+        "A": "Um sistema operacional",
+        "B": "Uma linguagem para consultar e gerenciar bancos de dados relacionais",
+        "C": "Um tipo de vírus",
+        "D": "Um protocolo de rede",
+        "E": "Um software de edição de vídeo"
+      },
+      "resposta_correta": "B",
+      "explicacao": "SQL (Structured Query Language) é a linguagem padrão para criar, consultar, atualizar e gerenciar dados em bancos relacionais."
+    },
+    {
+      "id": 10,
+      "tipo": "multipla_escolha",
+      "categoria": "banco_de_dados",
+      "pergunta": "Qual a função de uma chave primária?",
+      "alternativas": {
+        "A": "Criptografar os dados da tabela",
+        "B": "Identificar de forma única cada registro em uma tabela",
+        "C": "Conectar a tabela à internet",
+        "D": "Criar cópias de segurança automáticas",
+        "E": "Gerenciar permissões de usuários"
+      },
+      "resposta_correta": "B",
+      "explicacao": "Chave primária identifica de forma única cada registro em uma tabela, não podendo se repetir nem ser nula."
+    },
+    {
+      "id": 11,
+      "tipo": "multipla_escolha",
+      "categoria": "programacao",
+      "pergunta": "O que é um algoritmo?",
+      "alternativas": {
+        "A": "Um tipo de hardware",
+        "B": "Uma sequência finita de passos para resolver um problema",
+        "C": "Um sistema operacional",
+        "D": "Um tipo de rede social",
+        "E": "Um antivírus"
+      },
+      "resposta_correta": "B",
+      "explicacao": "Um algoritmo é uma sequência finita de passos bem definidos para resolver um problema ou realizar uma tarefa."
+    },
+    {
+      "id": 12,
+      "tipo": "multipla_escolha",
+      "categoria": "programacao",
+      "pergunta": "O que é uma variável em programação?",
+      "alternativas": {
+        "A": "Um tipo de impressora",
+        "B": "Um espaço na memória para armazenar um valor",
+        "C": "Um protocolo de internet",
+        "D": "Um tipo de vírus",
+        "E": "Um sistema de arquivos"
+      },
+      "resposta_correta": "B",
+      "explicacao": "Uma variável é um espaço na memória do computador usado para armazenar um valor que pode ser alterado durante a execução."
+    },
+    {
+      "id": 13,
+      "tipo": "multipla_escolha",
+      "categoria": "cloud_computing",
+      "pergunta": "Qual a diferença entre IaaS, PaaS e SaaS?",
+      "alternativas": {
+        "A": "São todos tipos de antivírus",
+        "B": "IaaS fornece infraestrutura, PaaS plataforma de desenvolvimento, SaaS software pronto para uso",
+        "C": "São tipos de memória RAM",
+        "D": "São protocolos de rede diferentes",
+        "E": "Não há diferença entre eles"
+      },
+      "resposta_correta": "B",
+      "explicacao": "IaaS fornece servidores e redes virtuais. PaaS fornece ambiente para desenvolver aplicativos. SaaS fornece aplicativos prontos para uso."
+    },
+    {
+      "id": 14,
+      "tipo": "multipla_escolha",
+      "categoria": "cloud_computing",
+      "pergunta": "O que é escalabilidade na nuvem?",
+      "alternativas": {
+        "A": "A capacidade de aumentar ou diminuir recursos conforme a demanda",
+        "B": "Um tipo de firewall",
+        "C": "Um protocolo de criptografia",
+        "D": "Um sistema de backup",
+        "E": "Um tipo de memória"
+      },
+      "resposta_correta": "A",
+      "explicacao": "Escalabilidade é a capacidade de aumentar ou diminuir recursos de computação conforme a demanda, de forma automática."
+    },
+    {
+      "id": 15,
+      "tipo": "multipla_escolha",
+      "categoria": "suporte_tecnico",
+      "pergunta": "O que é ITIL?",
+      "alternativas": {
+        "A": "Um sistema operacional",
+        "B": "Um conjunto de melhores práticas para gerenciamento de serviços de TI",
+        "C": "Um tipo de vírus",
+        "D": "Um protocolo de rede",
+        "E": "Um software de edição de imagens"
+      },
+      "resposta_correta": "B",
+      "explicacao": "ITIL é um conjunto de melhores práticas para gerenciamento de serviços de TI, focado em alinhar a TI às necessidades do negócio."
+    },
+    {
+      "id": 16,
+      "tipo": "multipla_escolha",
+      "categoria": "suporte_tecnico",
+      "pergunta": "O que é um ticket de suporte?",
+      "alternativas": {
+        "A": "Um tipo de antivírus",
+        "B": "Um registro formal de uma solicitação ou problema reportado ao setor de TI",
+        "C": "Um protocolo de internet",
+        "D": "Um componente de hardware",
+        "E": "Um sistema de arquivos"
+      },
+      "resposta_correta": "B",
+      "explicacao": "Um ticket é um registro formal de uma solicitação ou problema reportado por um usuário ao setor de TI, usado para rastrear o atendimento."
+    },
+    {
+      "id": 17,
+      "tipo": "verdadeiro_falso",
+      "categoria": "hardware",
+      "pergunta": "A memória RAM é volátil e perde os dados quando o computador é desligado.",
+      "resposta_correta": "VERDADEIRO",
+      "explicacao": "RAM (Memória de Acesso Aleatório) é volátil — perde os dados quando o computador é desligado, ao contrário da ROM."
+    },
+    {
+      "id": 18,
+      "tipo": "verdadeiro_falso",
+      "categoria": "redes",
+      "pergunta": "O roteador (router) conecta dispositivos dentro da mesma rede local.",
+      "resposta_correta": "FALSO",
+      "explicacao": "O roteador direciona o tráfego entre redes diferentes (LAN e WAN). O switch conecta dispositivos dentro da mesma rede local."
+    },
+    {
+      "id": 19,
+      "tipo": "verdadeiro_falso",
+      "categoria": "seguranca_informacao",
+      "pergunta": "A LGPD é a lei brasileira que regula o tratamento de dados pessoais.",
+      "resposta_correta": "VERDADEIRO",
+      "explicacao": "A LGPD (Lei nº 13.709/2018) regula o tratamento de dados pessoais no Brasil, garantindo direitos aos titulares."
+    },
+    {
+      "id": 20,
+      "tipo": "dissertativa",
+      "categoria": "programacao",
+      "pergunta": "Explique com suas palavras o que é uma API e por que é importante no desenvolvimento de software moderno.",
+      "resposta_esperada": "API (Interface de Programação de Aplicações) é um conjunto de regras e protocolos que permite que diferentes softwares se comuniquem e troquem dados entre si. É importante porque permite integração entre sistemas, reutilização de funcionalidades, desenvolvimento de microsserviços e criação de ecossistemas de aplicativos.",
+      "criterios_avaliacao": [
+        "Definição correta de API",
+        "Mencionar comunicação entre softwares",
+        "Citar pelo menos uma importância prática"
+      ]
+    }
+  ]
+}

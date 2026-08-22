@@ -1,0 +1,372 @@
+{
+  "titulo": "TI - Tecnologia da Informação - Nível Intermediário",
+  "nivel": "intermediário",
+  "total_questoes": 65,
+  "categorias": {
+    "hardware": {
+      "descricao": "Componentes físicos avançados e arquitetura de sistemas",
+      "questoes": [
+        {
+          "id": 1,
+          "pergunta": "O que é arquitetura x86 e x64 (AMD64)?",
+          "resposta": "x86 é a arquitetura de 32 bits desenvolvida pela Intel. x64 (ou AMD64) é a extensão de 64 bits criada pela AMD, permitindo endereçar mais memória RAM e processar dados maiores por ciclo de clock."
+        },
+        {
+          "id": 2,
+          "pergunta": "O que é RAID e quais são os níveis mais comuns?",
+          "resposta": "RAID (Redundant Array of Independent Disks) combina múltiplos discos para melhorar desempenho ou redundância. RAID 0 (striping, desempenho), RAID 1 (mirroring, redundância), RAID 5 (paridade distribuída), RAID 10 (combinação de 1 e 0)."
+        },
+        {
+          "id": 3,
+          "pergunta": "Qual a diferença entre memória DDR3, DDR4 e DDR5?",
+          "resposta": "Cada geração aumenta a velocidade de transferência e reduz o consumo de energia. DDR4 é mais rápida que DDR3, e DDR5 dobra a largura de banda do DDR4, além de melhorar a eficiência energética e permitir maiores capacidades por módulo."
+        },
+        {
+          "id": 4,
+          "pergunta": "O que é overclocking e quais os riscos?",
+          "resposta": "Overclocking é aumentar a frequência de clock de CPU/GPU além das especificações do fabricante para obter mais desempenho. Riscos: superaquecimento, instabilidade do sistema, redução da vida útil dos componentes e possível perda de garantia."
+        },
+        {
+          "id": 5,
+          "pergunta": "O que é uma UEFI e qual a diferença para BIOS tradicional?",
+          "resposta": "UEFI (Unified Extensible Firmware Interface) substituiu a BIOS tradicional. Oferece interface gráfica, suporte a discos maiores que 2TB (GPT), boot mais rápido, segurança Secure Boot e maior capacidade de configuração."
+        },
+        {
+          "id": 6,
+          "pergunta": "O que é NVMe e qual a vantagem sobre SATA para SSDs?",
+          "resposta": "NVMe (Non-Volatile Memory Express) é um protocolo de comunicação otimizado para SSDs via interface PCIe. É muito mais rápido que SATA (até 7x mais rápido), com menor latência e maior throughput, pois aproveita múltiplas filas de comandos."
+        },
+        {
+          "id": 7,
+          "pergunta": "O que é um SoC (System on a Chip)?",
+          "resposta": "SoC integra CPU, GPU, memória, controladores de I/O e outros componentes em um único chip, reduzindo consumo de energia e espaço. É comum em smartphones, tablets e alguns laptops (ex: Apple M1/M2, Qualcomm Snapdragon)."
+        },
+        {
+          "id": 8,
+          "pergunta": "O que é virtualização de hardware (VT-x/AMD-V)?",
+          "resposta": "VT-x (Intel) e AMD-V são extensões de virtualização nos processadores que permitem executar múltiplos sistemas operacionais simultaneamente de forma eficiente, acelerando o desempenho de máquinas virtuais."
+        }
+      ]
+    },
+    "software": {
+      "descricao": "Sistemas operacionais, virtualização e gerenciamento de software",
+      "questoes": [
+        {
+          "id": 9,
+          "pergunta": "O que é um kernel em um sistema operacional?",
+          "resposta": "O kernel é o núcleo do SO, responsável por gerenciar recursos de hardware (CPU, memória, dispositivos), controlar processos e facilitar a comunicação entre hardware e software."
+        },
+        {
+          "id": 10,
+          "pergunta": "Qual a diferença entre particionamento MBR e GPT?",
+          "resposta": "MBR (Master Boot Record) suporta até 4 partições primárias e discos de até 2TB. GPT (GUID Partition Table) suporta até 128 partições e discos de até 9,4 ZB, além de oferecer redundância de tabela de partições."
+        },
+        {
+          "id": 11,
+          "pergunta": "O que é um hipervisor Tipo 1 e Tipo 2?",
+          "resposta": "Hipervisor Tipo 1 (bare-metal) roda diretamente no hardware (ex: VMware ESXi, Hyper-V, Xen). Tipo 2 roda sobre um SO hospedeiro (ex: VirtualBox, VMware Workstation). Tipo 1 é mais eficiente e usado em datacenters."
+        },
+        {
+          "id": 12,
+          "pergunta": "O que é um container (Docker) e como difere de uma VM?",
+          "resposta": "Containers compartilham o kernel do SO hospedeiro, sendo mais leves e rápidos que VMs, que emulam hardware completo. Containers são ideais para microserviços e CI/CD, enquanto VMs oferecem maior isolamento."
+        },
+        {
+          "id": 13,
+          "pergunta": "O que é um sistema de arquivos e quais os mais comuns?",
+          "resposta": "Sistema de arquivos organiza como dados são armazenados e recuperados em disco. Comuns: NTFS (Windows), ext4 (Linux), APFS (macOS), FAT32 (compatível universal), exFAT (pendrives grandes)."
+        },
+        {
+          "id": 14,
+          "pergunta": "O que é um serviço (daemon) em Linux/Windows?",
+          "resposta": "Um serviço/daemon é um programa que roda em segundo plano sem interação direta do usuário, executando tarefas contínuas como servidor web, banco de dados, impressão ou atualizações automáticas."
+        },
+        {
+          "id": 15,
+          "pergunta": "O que é Active Directory (AD)?",
+          "resposta": "Active Directory é o serviço de diretório da Microsoft que gerencia usuários, computadores, grupos e políticas de segurança em uma rede corporativa Windows, centralizando autenticação e autorização."
+        },
+        {
+          "id": 16,
+          "pergunta": "O que é um patch e por que é importante aplicá-lo?",
+          "resposta": "Um patch é uma correção de software que resolve bugs, falhas de segurança ou melhora funcionalidades. Aplicar patches é crucial para proteger sistemas contra vulnerabilidades conhecidas exploradas por atacantes."
+        }
+      ]
+    },
+    "redes": {
+      "descricao": "Protocolos, topologias e infraestrutura de redes",
+      "questoes": [
+        {
+          "id": 17,
+          "pergunta": "O que é o modelo OSI e quais são suas 7 camadas?",
+          "resposta": "O modelo OSI é um framework conceitual de 7 camadas para comunicação de redes: 1-Física, 2-Enlace, 3-Rede, 4-Transporte, 5-Sessão, 6-Apresentação, 7-Aplicação. Cada camada tem funções específicas e se comunica com as adjacentes."
+        },
+        {
+          "id": 18,
+          "pergunta": "Qual a diferença entre TCP e UDP?",
+          "resposta": "TCP (Transmission Control Protocol) é orientado à conexão, garante entrega ordenada e confiável dos dados (ex: HTTP, FTP). UDP (User Datagram Protocol) é sem conexão, mais rápido mas não garante entrega (ex: streaming, DNS, jogos online)."
+        },
+        {
+          "id": 19,
+          "pergunta": "O que é NAT (Network Address Translation)?",
+          "resposta": "NAT traduz endereços IP privados de uma rede local em um único IP público para acesso à internet, permitindo que múltiplos dispositivos compartilhem uma única conexão externa e economizando endereços IPv4."
+        },
+        {
+          "id": 20,
+          "pergunta": "O que é DHCP e como funciona?",
+          "resposta": "DHCP (Dynamic Host Configuration Protocol) atribui automaticamente endereços IP, máscara de sub-rede, gateway e DNS aos dispositivos da rede. O processo envolve: Discover, Offer, Request e Acknowledge (DORA)."
+        },
+        {
+          "id": 21,
+          "pergunta": "O que é uma VLAN (Virtual LAN)?",
+          "resposta": "VLAN divide uma rede física em múltiplas redes lógicas isoladas, melhorando segurança, organização e reduzindo tráfego de broadcast. Dispositivos em VLANs diferentes não se comunicam diretamente sem um roteador."
+        },
+        {
+          "id": 22,
+          "pergunta": "O que é uma máscara de sub-rede (subnet mask)?",
+          "resposta": "A máscara de sub-rede define quais bits do endereço IP representam a rede e quais representam o host. Exemplo: 255.255.255.0 (/24) indica que os primeiros 24 bits são da rede e os últimos 8 são do host."
+        },
+        {
+          "id": 23,
+          "pergunta": "O que é CIDR (Classless Inter-Domain Routing)?",
+          "resposta": "CIDR é uma notação que representa redes IP sem as classes tradicionais (A, B, C), usando prefixos como /24, /16. Permite alocação mais flexível e eficiente de endereços IP."
+        },
+        {
+          "id": 24,
+          "pergunta": "O que é um proxy e quais seus tipos?",
+          "resposta": "Um proxy é um servidor intermediário entre cliente e internet. Tipos: proxy web (filtra conteúdo), proxy reverso (distribui carga para servidores), proxy SOCKS (genérico para qualquer tráfego), proxy transparente (invisível ao usuário)."
+        },
+        {
+          "id": 25,
+          "pergunta": "O que é o protocolo HTTPS e como difere do HTTP?",
+          "resposta": "HTTPS (HTTP Secure) usa criptografia TLS/SSL para proteger a comunicação entre navegador e servidor, garantindo confidencialidade, integridade e autenticidade. HTTP transmite dados em texto puro, sem segurança."
+        },
+        {
+          "id": 26,
+          "pergunta": "O que é IPv6 e por que foi criado?",
+          "resposta": "IPv6 é a nova versão do Protocolo de Internet com endereços de 128 bits (vs 32 bits do IPv4), oferecendo ~3,4x10^38 endereços únicos. Foi criado para resolver a exaustão de endereços IPv4 e inclui melhorias em segurança e autoconfiguração."
+        }
+      ]
+    },
+    "seguranca_informacao": {
+      "descricao": "Cibersegurança, ameaças avançadas e conformidade",
+      "questoes": [
+        {
+          "id": 27,
+          "pergunta": "O que é um ataque DDoS (Distributed Denial of Service)?",
+          "resposta": "DDoS é um ataque coordenado usando múltiplos dispositivos comprometidos (botnet) para sobrecarregar um servidor ou rede com tráfego massivo, tornando-o indisponível para usuários legítimos."
+        },
+        {
+          "id": 28,
+          "pergunta": "O que é um certificado digital SSL/TLS?",
+          "resposta": "Um certificado digital autentica a identidade de um site e criptografa a comunicação entre navegador e servidor. É emitido por uma Autoridade Certificadora (CA) e usa criptografia de chave pública."
+        },
+        {
+          "id": 29,
+          "pergunta": "O que é criptografia simétrica e assimétrica?",
+          "resposta": "Criptografia simétrica usa uma única chave para criptografar e descriptografar (ex: AES), sendo rápida. Assimétrica usa um par de chaves (pública e privada, ex: RSA), sendo mais segura para troca de chaves e assinaturas digitais."
+        },
+        {
+          "id": 30,
+          "pergunta": "O que é um ataque Man-in-the-Middle (MitM)?",
+          "resposta": "MitM é um ataque onde o invasor intercepta e possivelmente altera a comunicação entre duas partes sem que elas percebam. Pode ocorrer em redes Wi-Fi públicas não seguras ou via envenenamento ARP."
+        },
+        {
+          "id": 31,
+          "pergunta": "O que é um SIEM (Security Information and Event Management)?",
+          "resposta": "SIEM é uma plataforma que coleta, correlaciona e analisa logs e eventos de segurança de toda a infraestrutura em tempo real, ajudando a detectar ameaças, investigar incidentes e cumprir conformidade."
+        },
+        {
+          "id": 32,
+          "pergunta": "O que é pentest (teste de penetração)?",
+          "resposta": "Pentest é uma avaliação autorizada e controlada da segurança de um sistema, rede ou aplicação, onde especialistas simulam ataques reais para identificar vulnerabilidades antes que criminosos as explorem."
+        },
+        {
+          "id": 33,
+          "pergunta": "O que é um hash e para que serve?",
+          "resposta": "Hash é uma função matemática que converte dados de qualquer tamanho em uma string fixa de caracteres. É usado para verificar integridade de arquivos, armazenar senhas de forma segura (com salt) e em assinaturas digitais."
+        },
+        {
+          "id": 34,
+          "pergunta": "O que é Zero Trust (Confiança Zero)?",
+          "resposta": "Zero Trust é um modelo de segurança que assume que nenhum usuário ou dispositivo é confiável por padrão, mesmo dentro da rede corporativa. Exige verificação contínua de identidade, dispositivo e contexto para cada acesso."
+        },
+        {
+          "id": 35,
+          "pergunta": "O que é um WAF (Web Application Firewall)?",
+          "resposta": "WAF é um firewall específico para aplicações web que monitora, filtra e bloqueia tráfego HTTP malicioso, protegendo contra ataques como SQL Injection, XSS e CSRF."
+        },
+        {
+          "id": 36,
+          "pergunta": "O que é compliance em TI e quais frameworks existem?",
+          "resposta": "Compliance é o cumprimento de normas e regulamentos. Frameworks comuns: ISO 27001 (gestão de segurança), NIST (padrão americano), COBIT (governança de TI), PCI-DSS (dados de cartão), LGPD/GDPR (proteção de dados pessoais)."
+        }
+      ]
+    },
+    "banco_de_dados": {
+      "descricao": "Modelagem, otimização e administração de dados",
+      "questoes": [
+        {
+          "id": 37,
+          "pergunta": "O que é uma chave estrangeira (foreign key)?",
+          "resposta": "Chave estrangeira é um campo em uma tabela que referencia a chave primária de outra tabela, estabelecendo um relacionamento entre elas e garantindo integridade referencial dos dados."
+        },
+        {
+          "id": 38,
+          "pergunta": "Qual a diferença entre JOINs INNER, LEFT, RIGHT e FULL OUTER?",
+          "resposta": "INNER JOIN retorna apenas registros com correspondência em ambas as tabelas. LEFT JOIN retorna todos da tabela esquerda + correspondências da direita. RIGHT JOIN é o inverso. FULL OUTER retorna todos os registros de ambas as tabelas, com NULL onde não houver correspondência."
+        },
+        {
+          "id": 39,
+          "pergunta": "O que é um índice (index) em banco de dados?",
+          "resposta": "Um índice é uma estrutura de dados que acelera consultas em colunas específicas, funcionando como o índice de um livro. Melhora drasticamente a performance de buscas, mas pode diminuir a velocidade de INSERT/UPDATE/DELETE."
+        },
+        {
+          "id": 40,
+          "pergunta": "O que é ACID em transações de banco de dados?",
+          "resposta": "ACID são propriedades que garantem confiabilidade em transações: Atomicidade (tudo ou nada), Consistência (dados válidos após a transação), Isolamento (transações não interferem entre si) e Durabilidade (dados persistem mesmo após falhas)."
+        },
+        {
+          "id": 41,
+          "pergunta": "O que é um trigger em banco de dados?",
+          "resposta": "Um trigger é um procedimento armazenado que é executado automaticamente quando ocorre um evento específico (INSERT, UPDATE, DELETE) em uma tabela, usado para auditoria, validação ou manutenção de dados."
+        },
+        {
+          "id": 42,
+          "pergunta": "O que é um stored procedure?",
+          "resposta": "Stored procedure é um conjunto de instruções SQL pré-compiladas e armazenadas no banco de dados, que pode ser executado repetidamente. Melhora performance, segurança e reutilização de código."
+        },
+        {
+          "id": 43,
+          "pergunta": "O que é sharding em banco de dados?",
+          "resposta": "Sharding é a técnica de dividir horizontalmente um banco de dados grande em pedaços menores (shards) distribuídos em múltiplos servidores, melhorando escalabilidade e performance em aplicações de grande volume."
+        },
+        {
+          "id": 44,
+          "pergunta": "O que é um deadlock em banco de dados?",
+          "resposta": "Deadlock ocorre quando duas ou mais transações ficam bloqueadas indefinidamente, cada uma esperando que a outra libere um recurso. O SGBD detecta e resolve geralmente abortando uma das transações."
+        }
+      ]
+    },
+    "programacao": {
+      "descricao": "Desenvolvimento, padrões e arquitetura de software",
+      "questoes": [
+        {
+          "id": 45,
+          "pergunta": "O que é orientação a objetos e quais seus 4 pilares?",
+          "resposta": "Programação Orientada a Objetos organiza código em objetos que encapsulam dados e comportamentos. Os 4 pilares são: Encapsulamento, Herança, Polimorfismo e Abstração."
+        },
+        {
+          "id": 46,
+          "pergunta": "O que é REST API e quais seus princípios?",
+          "resposta": "REST (Representational State Transfer) é um estilo arquitetural para APIs HTTP. Princípios: cliente-servidor, stateless (sem estado), cacheable, interface uniforme (recursos identificados por URIs), sistema em camadas."
+        },
+        {
+          "id": 47,
+          "pergunta": "O que é um framework e qual a diferença para uma biblioteca?",
+          "resposta": "Uma biblioteca é um conjunto de funções que o desenvolvedor chama quando precisa. Um framework fornece uma estrutura completa que inverte o controle (IoC) — o framework chama o código do desenvolvedor, não o contrário."
+        },
+        {
+          "id": 48,
+          "pergunta": "O que é CI/CD (Integração Contínua / Entrega Contínua)?",
+          "resposta": "CI/CD é uma prática DevOps onde CI automatiza a integração e teste de código a cada alteração, e CD automatiza o deploy para ambientes de staging/produção, acelerando entregas e reduzindo erros manuais."
+        },
+        {
+          "id": 49,
+          "pergunta": "O que é um design pattern (padrão de projeto)?",
+          "resposta": "Design patterns são soluções reutilizáveis para problemas comuns de design de software. Exemplos: Singleton, Factory, Observer, MVC, Strategy. Não são código pronto, mas modelos de solução."
+        },
+        {
+          "id": 50,
+          "pergunta": "O que é um webhook?",
+          "resposta": "Webhook é um mecanismo de callback HTTP onde um sistema notifica outro automaticamente quando um evento ocorre, em vez de o segundo sistema precisar consultar periodicamente (polling)."
+        },
+        {
+          "id": 51,
+          "pergunta": "O que é um ORM (Object-Relational Mapping)?",
+          "resposta": "ORM é uma técnica que mapeia objetos de uma aplicação para tabelas de um banco de dados relacional, permitindo manipular dados usando código orientado a objetos em vez de escrever SQL manualmente."
+        },
+        {
+          "id": 52,
+          "pergunta": "O que é teste unitário, integração e end-to-end (E2E)?",
+          "resposta": "Teste unitário verifica funções/métodos isoladamente. Teste de integração verifica a comunicação entre módulos. Teste E2E simula o fluxo completo do usuário na aplicação, como um navegador automatizado."
+        },
+        {
+          "id": 53,
+          "pergunta": "O que é JSON e por que é tão usado em APIs?",
+          "resposta": "JSON (JavaScript Object Notation) é um formato leve de troca de dados, legível por humanos e fácil de parsear por máquinas. É independente de linguagem, estruturado e se tornou o padrão para APIs REST."
+        }
+      ]
+    },
+    "cloud_computing": {
+      "descricao": "Arquitetura de nuvem, orquestração e DevOps",
+      "questoes": [
+        {
+          "id": 54,
+          "pergunta": "O que é Kubernetes (K8s)?",
+          "resposta": "Kubernetes é uma plataforma open-source de orquestração de containers que automatiza o deploy, escalonamento e gerenciamento de aplicações containerizadas em clusters de servidores."
+        },
+        {
+          "id": 55,
+          "pergunta": "Qual a diferença entre escalabilidade vertical e horizontal?",
+          "resposta": "Escalabilidade vertical (scale up) aumenta recursos de uma única máquina (mais CPU/RAM). Escalabilidade horizontal (scale out) adiciona mais máquinas ao cluster, distribuindo a carga entre elas."
+        },
+        {
+          "id": 56,
+          "pergunta": "O que é IaC (Infrastructure as Code)?",
+          "resposta": "IaC é a prática de gerenciar e provisionar infraestrutura de TI usando arquivos de configuração versionáveis (código), em vez de configuração manual. Ferramentas: Terraform, AWS CloudFormation, Ansible."
+        },
+        {
+          "id": 57,
+          "pergunta": "O que é um load balancer (balanceador de carga)?",
+          "resposta": "Load balancer distribui o tráfego de rede entre múltiplos servidores para evitar sobrecarga de um único servidor, melhorar disponibilidade e tolerância a falhas. Tipos: Layer 4 (transporte) e Layer 7 (aplicação)."
+        },
+        {
+          "id": 58,
+          "pergunta": "O que é serverless computing?",
+          "resposta": "Serverless é um modelo de computação em nuvem onde o provedor gerencia toda a infraestrutura e o desenvolvedor apenas escreve e executa código em funções. O cliente paga apenas pelo tempo de execução. Exemplos: AWS Lambda, Azure Functions."
+        },
+        {
+          "id": 59,
+          "pergunta": "O que é um CDN (Content Delivery Network)?",
+          "resposta": "CDN é uma rede distribuída de servidores que entrega conteúdo (imagens, vídeos, páginas) aos usuários a partir do servidor mais próximo geograficamente, reduzindo latência e melhorando a velocidade de carregamento."
+        },
+        {
+          "id": 60,
+          "pergunta": "O que é um ambiente multi-cloud?",
+          "resposta": "Multi-cloud é a estratégia de usar serviços de múltiplos provedores de nuvem (AWS + Azure + GCP) simultaneamente, evitando dependência de um único fornecedor (vendor lock-in) e aproveitando os melhores serviços de cada um."
+        }
+      ]
+    },
+    "suporte_tecnico": {
+      "descricao": "Gestão de serviços, monitoramento e resolução avançada",
+      "questoes": [
+        {
+          "id": 61,
+          "pergunta": "O que é um CMDB (Configuration Management Database)?",
+          "resposta": "CMDB é um banco de dados que armazena informações sobre todos os componentes de TI (hardware, software, serviços, pessoas) e seus relacionamentos, servindo como fonte única de verdade para gestão de mudanças e incidentes."
+        },
+        {
+          "id": 62,
+          "pergunta": "O que é ITSM (IT Service Management)?",
+          "resposta": "ITSM é o conjunto de processos e práticas para planejar, entregar e gerenciar serviços de TI de forma alinhada às necessidades do negócio, baseado em frameworks como ITIL."
+        },
+        {
+          "id": 63,
+          "pergunta": "O que é um RDM (Remote Desktop / Acesso Remoto)?",
+          "resposta": "RDM permite acessar e controlar um computador remotamente pela internet ou rede local. Ferramentas comuns: TeamViewer, AnyDesk, Windows Remote Desktop (RDP), VNC. É essencial para suporte técnico remoto."
+        },
+        {
+          "id": 64,
+          "pergunta": "O que é monitoramento proativo de infraestrutura?",
+          "resposta": "Monitoramento proativo usa ferramentas (Zabbix, Nagios, PRTG, Datadog) para detectar anomalias, uso excessivo de recursos ou falhas iminentes antes que impactem os usuários, permitindo ação preventiva."
+        },
+        {
+          "id": 65,
+          "pergunta": "O que é um plano de recuperação de desastres (DRP)?",
+          "resposta": "DRP é um documento estruturado que define os procedimentos para recuperar sistemas, dados e operações de TI após um desastre (natural, ciberataque, falha crítica), incluindo RTO (tempo de recuperação) e RPO (ponto de recuperação)."
+        }
+      ]
+    }
+  }
+}
