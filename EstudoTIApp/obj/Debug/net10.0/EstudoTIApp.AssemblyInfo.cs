@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("EstudoTIApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0cb6a2a04cf1dcb2bd4989b598e46d6d1955d15e")]
 [assembly: System.Reflection.AssemblyProductAttribute("EstudoTIApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("EstudoTIApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

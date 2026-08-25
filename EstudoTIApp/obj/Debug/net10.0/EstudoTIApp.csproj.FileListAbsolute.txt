@@ -90,3 +90,4 @@
 /home/airton/RiderProjects/EstudoTIApp/EstudoTIApp/obj/Debug/net10.0/EstudoTIApp.pdb
 /home/airton/RiderProjects/EstudoTIApp/EstudoTIApp/obj/Debug/net10.0/EstudoTIApp.genruntimeconfig.cache
 /home/airton/RiderProjects/EstudoTIApp/EstudoTIApp/obj/Debug/net10.0/ref/EstudoTIApp.dll
+/home/airton/RiderProjects/EstudoTIApp/EstudoTIApp/obj/Debug/net10.0/EstudoTIApp.sourcelink.json
