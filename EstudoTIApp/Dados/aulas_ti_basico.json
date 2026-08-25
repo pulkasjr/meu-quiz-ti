@@ -1,59 +1,58 @@
 {
   "titulo": "Prova de TI - Nível Avançado",
   "nivel": "avançado",
-  "total_questoes": 70,
   "questoes": [
     {
       "id": 1,
       "categoria": "hardware",
-      "pergunta": "O que é arquitetura NUMA (Non-Uniform Memory Access) e onde é aplicada?",
+      "pergunta": "O que é arquitetura NUMA (Non-Uniform Memory Access)?",
       "alternativas": {
-        "A": "Um sistema de arquivos distribuído para nuvem.",
-        "B": "Arquitetura onde cada processador acessa sua própria memória local mais rápido que a de outros processadores.",
-        "C": "Um protocolo de segurança para redes Wi-Fi empresariais.",
-        "D": "Uma forma de virtualização de placas de vídeo em containers."
+        "A": "Um sistema onde toda a RAM é acessada com a mesma latência.",
+        "B": "Arquitetura onde cada processador acessa sua própria memória local mais rápido que a de outros.",
+        "C": "Um tipo de cache exclusivo para GPUs.",
+        "D": "Um protocolo de rede para SSDs externos."
       },
       "resposta_correta": "B",
-      "explicacao": "NUMA é usada em servidores de alta performance para permitir que centenas de núcleos processem dados escalando a memória de forma eficiente."
+      "explicacao": "NUMA permite que processadores em sistemas multiprocessados acessem sua própria memória local com menor latência do que a memória compartilhada."
     },
     {
       "id": 2,
       "categoria": "hardware",
-      "pergunta": "O que é um FPGA (Field-Programmable Gate Array) e qual sua vantagem?",
+      "pergunta": "Qual a vantagem de um FPGA sobre uma CPU comum?",
       "alternativas": {
-        "A": "Um tipo de HD que não apaga os dados nunca.",
-        "B": "Um software que emula processadores antigos.",
-        "C": "Um circuito integrado reconfigurável que executa funções específicas direto no hardware.",
-        "D": "Uma memória RAM que funciona sem energia elétrica."
+        "A": "É mais barato para uso doméstico.",
+        "B": "Possui clock mais alto que qualquer processador.",
+        "C": "Permite paralelismo massivo e funções executadas direto no hardware.",
+        "D": "Não requer energia para manter os dados."
       },
       "resposta_correta": "C",
-      "explicacao": "A vantagem do FPGA é o paralelismo massivo e eficiência energética superior para tarefas como IA e criptografia."
+      "explicacao": "FPGAs são reconfiguráveis em nível de hardware, oferecendo eficiência energética e desempenho superior para tarefas específicas como IA."
     },
     {
       "id": 3,
       "categoria": "redes",
-      "pergunta": "Qual o papel fundamental do BGP (Border Gateway Protocol) na Internet?",
+      "pergunta": "Qual o papel do BGP (Border Gateway Protocol) na internet?",
       "alternativas": {
-        "A": "Conectar mouses e teclados sem fio.",
-        "B": "Roteamento entre diferentes Sistemas Autônomos (AS) na Internet.",
-        "C": "Distribuir nomes de domínio para sites locais.",
-        "D": "Criptografar e-mails antes do envio."
+        "A": "Atribuir IPs dinâmicos via Wi-Fi.",
+        "B": "Roteamento entre diferentes Sistemas Autônomos (AS).",
+        "C": "Gerenciar nomes de domínio locais.",
+        "D": "Criptografar arquivos em trânsito."
       },
       "resposta_correta": "B",
-      "explicacao": "Sem o BGP, as grandes redes que formam a espinha dorsal da internet não conseguiriam conversar entre si."
+      "explicacao": "O BGP é o protocolo fundamental que permite a comunicação entre os grandes provedores que formam a internet."
     },
     {
       "id": 4,
       "categoria": "software",
-      "pergunta": "O que é eBPF (extended Berkeley Packet Filter) no Linux?",
+      "pergunta": "O que define um Sistema Operacional de Tempo Real (RTOS)?",
       "alternativas": {
-        "A": "Um antivírus padrão do Manjaro.",
-        "B": "Um sistema de arquivos para servidores de arquivos.",
-        "C": "Tecnologia que permite executar programas seguros no kernel sem alterar o código-fonte dele.",
-        "D": "Um comando para deletar partições de disco."
+        "A": "É um sistema que nunca trava.",
+        "B": "É um sistema com interface gráfica em 3D.",
+        "C": "Garante tempo de resposta determinístico para eventos críticos.",
+        "D": "Só roda em supercomputadores."
       },
       "resposta_correta": "C",
-      "explicacao": "eBPF revolucionou o Linux ao permitir monitoramento e segurança em tempo real diretamente no núcleo do sistema."
+      "explicacao": "RTOS é usado em sistemas onde o tempo de resposta é vital, como em aviação, medicina e indústria."
     }
   ]
 }
